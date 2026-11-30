@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI HOT 日报 · 2026年11月30日 星期一</title>
+<style>
+:root{
+  --bg:#0c0e14; --bg2:#11141d; --card:#161a25; --card2:#1b2030;
+  --bd:#232a3a; --tx:#e7ecf5; --mut:#9aa6bd; --mut2:#6b768c;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:radial-gradient(1200px 600px at 80% -10%,#1a1f33 0%,var(--bg) 55%) fixed,var(--bg);
+  color:var(--tx); line-height:1.6; padding-bottom:80px;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* HERO */
+.hero{padding:54px 0 26px;text-align:center}
+.kicker{
+  display:inline-block;font-size:13px;letter-spacing:3px;color:var(--mut);
+  border:1px solid var(--bd);border-radius:999px;padding:5px 16px;margin-bottom:18px;
+  background:rgba(255,255,255,.02)
+}
+.hero h1{
+  font-size:clamp(34px,6vw,60px);font-weight:800;letter-spacing:-1px;line-height:1.1;
+  background:linear-gradient(92deg,#a78bfa 0%,#60a5fa 38%,#34d399 70%,#f472b6 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero .date{font-size:clamp(16px,2.4vw,22px);color:var(--tx);font-weight:600;margin-top:10px}
+.hero .sub{color:var(--mut);font-size:14px;margin-top:6px}
+.hero .meta{color:var(--mut2);font-size:13px;margin-top:4px}
+.hstats{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+.hstat{
+  background:linear-gradient(180deg,var(--card),var(--card2));
+  border:1px solid var(--bd);border-radius:16px;padding:16px 22px;min-width:148px;
+  display:flex;flex-direction:column;align-items:center;gap:2px;
+  border-top:3px solid var(--c);
+}
+.hstat-emoji{font-size:22px}
+.hstat-num{font-size:30px;font-weight:800;color:var(--c);line-height:1.1}
+.hstat-label{font-size:12.5px;color:var(--mut)}
+
+/* NAV */
+.nav{
+  position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);
+  background:rgba(12,14,20,.82);border-bottom:1px solid var(--bd);
+  margin-top:14px;
+}
+.nav-inner{display:flex;flex-wrap:wrap;gap:6px;padding:11px 20px;max-width:1180px;margin:0 auto}
+.nav-link{
+  display:inline-flex;align-items:center;gap:7px;font-size:13.5px;color:var(--mut);
+  padding:7px 13px;border:1px solid var(--bd);border-radius:999px;
+  transition:.18s;background:rgba(255,255,255,.02)
+}
+.nav-link:hover{color:var(--tx);border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
+.nav-link .dot{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.nav-link .cnt{font-size:11px;color:var(--mut2);background:rgba(255,255,255,.05);border-radius:999px;padding:1px 7px}
+
+/* SECTIONS */
+.section{padding:38px 0 6px;scroll-margin-top:64px}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.sec-emoji{font-size:26px}
+.sec-title{font-size:23px;font-weight:750}
+.sec-cnt{margin-left:auto;font-size:13px;color:var(--mut);
+  border:1px solid var(--bd);border-radius:999px;padding:3px 12px;background:rgba(255,255,255,.02)}
+.sec-title::after{content:"";display:block;height:3px;width:46px;margin-top:6px;border-radius:3px;background:var(--c)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.card{
+  background:linear-gradient(180deg,var(--card),var(--card2));
+  border:1px solid var(--bd);border-radius:16px;padding:18px 18px 16px;
+  display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden;
+  transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease
+}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--c);opacity:.85}
+.card:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 14px 34px -16px var(--c)}
+.card-top{display:flex;align-items:center;gap:10px}
+.badge{
+  font-size:14px;font-weight:800;color:var(--c);min-width:38px;height:30px;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:color-mix(in srgb,var(--c) 14%,transparent);
+  border:1px solid color-mix(in srgb,var(--c) 40%,transparent);border-radius:9px
+}
+.chip{
+  font-size:12px;color:var(--mut);background:rgba(255,255,255,.04);
+  border:1px solid var(--bd);border-radius:999px;padding:4px 11px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%
+}
+.card-title{font-size:16.5px;font-weight:700;line-height:1.42}
+.card-title a{transition:.15s}
+.card-title a:hover{color:var(--c)}
+.card-sum{font-size:14px;color:var(--mut);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  border-top:1px solid var(--bd);padding-top:11px;margin-top:2px}
+.time{font-size:12.5px;color:var(--mut2)}
+.orig{font-size:13px;font-weight:600;color:var(--c);
+  border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:9px;padding:5px 12px;
+  transition:.15s;white-space:nowrap}
+.orig:hover{background:var(--c);color:#0c0e14}
+.card.opp{background:linear-gradient(180deg,#1a1526,#211a2e)}
+.opp-btn{
+  font-size:13px;font-weight:600;color:#f59e0b;cursor:pointer;
+  background:color-mix(in srgb,#f59e0b 12%,transparent);
+  border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);border-radius:9px;
+  padding:6px 14px;transition:.15s;font-family:inherit
+}
+.opp-btn:hover{background:#f59e0b;color:#0c0e14}
+
+/* 商机详情模态框 */
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.show{display:flex}
+.modal-mask{position:absolute;inset:0;background:rgba(6,8,14,.72);backdrop-filter:blur(4px)}
+.modal-box{
+  position:relative;max-width:600px;width:100%;max-height:86vh;overflow:auto;
+  background:linear-gradient(180deg,#1b2030,#151927);
+  border:1px solid color-mix(in srgb,#f59e0b 40%,var(--bd));border-radius:18px;
+  padding:24px 26px;box-shadow:0 24px 60px -20px rgba(0,0,0,.6)
+}
+.modal-close{
+  position:absolute;top:14px;right:16px;width:34px;height:34px;border-radius:10px;
+  background:rgba(255,255,255,.06);border:1px solid var(--bd);color:var(--mut);
+  font-size:19px;line-height:1;cursor:pointer;transition:.15s
+}
+.modal-close:hover{color:var(--tx);border-color:var(--mut)}
+.modal-tag{display:inline-block;font-size:12px;color:#f59e0b;border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);
+  border-radius:999px;padding:3px 12px;background:color-mix(in srgb,#f59e0b 10%,transparent);margin-bottom:10px}
+.modal-title{font-size:21px;font-weight:750;line-height:1.35;margin-bottom:8px}
+.modal-signal{font-size:13.5px;color:var(--mut);background:rgba(255,255,255,.03);
+  border:1px solid var(--bd);border-radius:12px;padding:10px 14px;margin-bottom:16px}
+.modal-body{display:flex;flex-direction:column;gap:14px}
+.mrow{display:flex;flex-direction:column;gap:4px}
+.mk{font-size:12.5px;font-weight:600;color:#f59e0b;letter-spacing:.5px}
+.mrow p{font-size:14px;color:var(--tx);line-height:1.65;white-space:pre-line}
+.mrow.warn{border-left:3px solid #f87171;background:rgba(248,113,113,.06);
+  border-radius:0 10px 10px 0;padding:6px 14px 8px 12px;margin-left:2px}
+.mk.warn{color:#f87171}
+.opp-link{display:inline-block;margin-top:18px;font-size:13.5px;font-weight:600;color:#f59e0b;
+  border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);border-radius:9px;padding:7px 14px;transition:.15s}
+.opp-link:hover{background:#f59e0b;color:#0c0e14}
+
+/* FOOTER */
+.foot{margin-top:46px;padding:22px 0 8px;border-top:1px solid var(--bd);
+  color:var(--mut2);font-size:13px;text-align:center;line-height:1.9}
+.foot a{color:var(--mut)}
+.to-top{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:linear-gradient(135deg,#a78bfa,#60a5fa);color:#0c0e14;font-size:20px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 10px 26px -10px #60a5fa;opacity:0;pointer-events:none;transition:.25s;z-index:30
+}
+.to-top.show{opacity:1;pointer-events:auto}
+@media(max-width:560px){.hstat{min-width:44%}.hero{padding-top:38px}}
+</style>
+</head>
+<body>
+<header class="hero wrap">
+  <span class="kicker">AI · HOT · DAILY</span>
+  <h1>AI HOT 日报</h1>
+  <div class="date">2026年11月30日 星期一</div>
+  <div class="sub">今日 AI 圈精选 · 共 4 条（官方当日无要闻，近 72 小时补充收录）</div>
+  <div class="meta">生成于 11月30日 08:00（北京时间） ｜ 收录区间 11月29日 08:00（北京时间） – 11月30日 08:00（北京时间）</div>
+  <div class="hstats"><div class="hstat" style="--c:#34d399"><span class="hstat-emoji">📊</span><span class="hstat-num">2</span><span class="hstat-label">行业动态</span></div><div class="hstat" style="--c:#fbbf24"><span class="hstat-emoji">📄</span><span class="hstat-num">1</span><span class="hstat-label">论文研究</span></div><div class="hstat" style="--c:#f472b6"><span class="hstat-emoji">💡</span><span class="hstat-num">1</span><span class="hstat-label">技巧与观点</span></div><div class="hstat" style="--c:#f59e0b"><span class="hstat-emoji">💡</span><span class="hstat-num">3</span><span class="hstat-label">今日商机</span></div></div>
+</header>
+
+<nav class="nav"><div class="nav-inner"><a class="nav-link" href="#sec-industry" style="--c:#34d399"><span class="dot"></span>行业动态<span class="cnt">2</span></a><a class="nav-link" href="#sec-papers" style="--c:#fbbf24"><span class="dot"></span>论文研究<span class="cnt">1</span></a><a class="nav-link" href="#sec-tips" style="--c:#f472b6"><span class="dot"></span>技巧与观点<span class="cnt">1</span></a><a class="nav-link" href="#sec-opportunities" style="--c:#f59e0b"><span class="dot"></span>今日商机<span class="cnt">3</span></a></div></nav>
+
+<main class="wrap">
+
+    <section id="sec-industry" class="section" style="--c:#34d399">
+      <div class="sec-head">
+        <span class="sec-emoji">📊</span>
+        <h2 class="sec-title">行业动态</h2>
+        <span class="sec-cnt">2 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">01</span>
+            <span class="chip" title="X：Rohan Paul (@rohanpaul_ai)">X：Rohan Paul (@rohanpaul_ai)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/rohanpaul_ai/status/2126214860421914884" target="_blank" rel="noopener noreferrer">Dragos 调查称 MiniMax 在用户请求不存储的情况下仍打开提示词中的私有链接</a>
+          </h3>
+          <p class="card-sum">据美国安全公司 Dragos，MiniMax 收集并打开了用户提示词中的私有链接，即便用户要求不存储数据。</p>
+          <div class="card-foot">
+            <span class="time">🗓 11月30日 星期一</span>
+            <a class="orig" href="https://x.com/rohanpaul_ai/status/2126214860421914884" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">02</span>
+            <span class="chip" title="X：面壁智能 OpenBMB (@OpenBMB)">X：面壁智能 OpenBMB (@OpenBMB)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/OpenBMB/status/2126308118741323853" target="_blank" rel="noopener noreferrer">OpenBMB 点评 InternLM 基于 MiniCPM-o 4.5 打造的 Sage-Interaction</a>
+          </h3>
+          <p class="card-sum">OpenBMB 转发并点评上海人工智能实验室 InternLM 团队发布的开源全双工语音视频模型 Sage-Inter…</p>
+          <div class="card-foot">
+            <span class="time">🗓 11月30日 星期一</span>
+            <a class="orig" href="https://x.com/OpenBMB/status/2126308118741323853" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-papers" class="section" style="--c:#fbbf24">
+      <div class="sec-head">
+        <span class="sec-emoji">📄</span>
+        <h2 class="sec-title">论文研究</h2>
+        <span class="sec-cnt">1 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#fbbf24">
+          <div class="card-top">
+            <span class="badge">03</span>
+            <span class="chip" title="公众号：MiniMax（稀宇科技）">公众号：MiniMax（稀宇科技）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw" target="_blank" rel="noopener noreferrer">MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件</a>
+          </h3>
+          <p class="card-sum">MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并…</p>
+          <div class="card-foot">
+            <span class="time">🗓 11月30日 星期一</span>
+            <a class="orig" href="https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-tips" class="section" style="--c:#f472b6">
+      <div class="sec-head">
+        <span class="sec-emoji">💡</span>
+        <h2 class="sec-title">技巧与观点</h2>
+        <span class="sec-cnt">1 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#f472b6">
+          <div class="card-top">
+            <span class="badge">04</span>
+            <span class="chip" title="X：卡兹克 (@Khazix0918)">X：卡兹克 (@Khazix0918)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/Khazix0918/status/2126294658431201385" target="_blank" rel="noopener noreferrer">Antigravity 实用技巧：在 GEMINI.md 加一句话让模型边干活边汇报</a>
+          </h3>
+          <p class="card-sum">卡兹克分享一个 Antigravity 使用技巧，针对模型长时间闷头干活不输出信息的问题，只需在 GEMINI.md …</p>
+          <div class="card-foot">
+            <span class="time">🗓 11月30日 星期一</span>
+            <a class="orig" href="https://x.com/Khazix0918/status/2126294658431201385" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+
+    <section id="sec-opportunities" class="section" style="--c:#f59e0b">
+      <div class="sec-head">
+        <span class="sec-emoji">💡</span>
+        <h2 class="sec-title">今日商机</h2>
+        <span class="sec-cnt">3 条</span>
+      </div>
+      <div class="grid">
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 01</span>
+            <span class="chip">国内·合规服务型</span>
+          </div>
+          <h3 class="card-title">本地生活商家的「不接待」整改：把预约要求写进商品详情页</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>抖音生活服务《综合行业商家不接待行为治理细则》11月23日公示修订、11月30日首次生效，六类拒接待场景中以「未在商品详情页说明预约要求」引发的客诉最集中，负反馈率高会触发处置。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(1)">查看分析</button>
+          </div>
+        </article>
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 02</span>
+            <span class="chip">国内·服务型</span>
+          </div>
+          <h3 class="card-title">给具身智能公司做真实场景数据采集外包</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>36氪 11月30日复盘：11月23日至24日两天内章鱼动力、傲意科技、英汉思动力先后披露数亿元级融资，资本正从通用整机挤向「大脑」与灵巧手、训练数据、场景产品两端；2026上半年国内具身智能融资322起、约935亿元。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(2)">查看分析</button>
+          </div>
+        </article>
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 03</span>
+            <span class="chip">外贸·服务型</span>
+          </div>
+          <h3 class="card-title">TikTok Shop 东南亚店铺评分申诉代办</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>TikTok Shop 11月26日更新泰国、马来西亚、菲律宾、越南、印尼五站店铺评分申诉规则，12月1日起向所有卖家开放：差评率、卖家责任退换货率、快速发货率等6项指标可申诉，同一订单同一指标最多3次，单张工单最多30单，审核约3个日历日。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(3)">查看分析</button>
+          </div>
+        </article></div>
+    </section>
+</main>
+
+<footer class="foot wrap">
+  本日报共 <b style="color:var(--mut)">4</b> 条 ｜ 数据来源：公开资讯渠道自动化聚合，每条附原文出处<br>
+  生成于 11月30日 08:00（北京时间） ｜ 收录区间 11月29日 08:00（北京时间） – 11月30日 08:00（北京时间）
+</footer>
+
+
+        <div class="modal" id="opp-modal-1">
+          <div class="modal-mask" onclick="closeOpp(1)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(1)" title="关闭">×</button>
+            <div class="modal-tag">国内·合规服务型</div>
+            <h3 class="modal-title">本地生活商家的「不接待」整改：把预约要求写进商品详情页</h3>
+            <p class="modal-signal">信号依据：抖音生活服务《综合行业商家不接待行为治理细则》11月23日公示修订、11月30日首次生效，六类拒接待场景中以「未在商品详情页说明预约要求」引发的客诉最集中，负反馈率高会触发处置。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>餐饮、美容洗浴、民宿、亲子场馆等有预约环节的本地生活商家，尤其是有多个门店、团购券在售的。触达渠道是抖音本地服务商群、同城商家互助群、以及给商家做代运营的同行。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>商家真正怕的不是罚款，是不接待客诉悄悄拉低门店分、把流量掐掉。平台判责看的是商品详情页写了什么，而绝大多数商家把预约规则写在客服话术和前台告示上，页面上一个字没有。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>不需要资质，不需要开发，一台电脑加一套检查表就能开工；核心动作是逐店比对话术与详情页、补字段、留证据，AI 能批量起草说明文案，人只做判断和沟通。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低。主要成本是时间：一家店完整整改约 3–4 小时（估算），现金支出基本为零，最多花几百元买同城商家名录与素材模板。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>最大的坑是把自己做成「包过」承诺方——细则写明平台按违规情节和整改表现裁量，你控制不了处置结果，一旦客户被罚就会回头找你退钱。第二个坑是只改页面不改履约：页面写了要提前一天预约、实际到店还能插队，客诉照样来。第三个坑是把六类场景当六条文案复制粘贴，不同业态口径完全不同，模板化交付会被商家一眼看穿。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>挑三家本地商家（最好一家餐饮、一家美容、一家民宿），把它们的团购详情页和客服话术逐条对照六类场景做成一份两页自查表，免费送出去换一次面谈。</p></div>
+            </div>
+            <a class="opp-link" href="https://www.fuwushang365.com/article/bujiedai-zhili-xize-1130-shengxiao-liu-lei-changjing" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+        <div class="modal" id="opp-modal-2">
+          <div class="modal-mask" onclick="closeOpp(2)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(2)" title="关闭">×</button>
+            <div class="modal-tag">国内·服务型</div>
+            <h3 class="modal-title">给具身智能公司做真实场景数据采集外包</h3>
+            <p class="modal-signal">信号依据：36氪 11月30日复盘：11月23日至24日两天内章鱼动力、傲意科技、英汉思动力先后披露数亿元级融资，资本正从通用整机挤向「大脑」与灵巧手、训练数据、场景产品两端；2026上半年国内具身智能融资322起、约935亿元。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>拿到融资、正在补数据的中小具身智能与人形机器人公司，以及给它们做算法外包的团队。触达渠道是机器人/具身智能行业社群、展会与高校实验室，以及这些公司的招聘页（常年挂数据采集岗）。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>模型不缺算力，缺的是真实场景下的操作数据。这些公司自己雇人采集成本高、扩量慢，愿意按条或按小时外包。你提供的是组织能力和质检，不是算法。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>启动只需一部手机、一份采集规范和一队可随时上岗的采集者（兼职、宝妈、退休人员都能干），不需要硬件也不需要写代码；适合 2–4 人做调度与质检，不必是程序员。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低到中。设备与差旅约几千元（估算），主要支出是采集者按件计酬的垫付，通常要扛住 1–2 个月账期。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>三个坑必须提前防：一是验收标准由客户单方定，拍完说不合格、扣量甚至不结，合同要写清抽检比例、返工上限和结算节点；二是数据合规，涉及人脸、家庭场景、儿童画面的必须拿到书面授权，否则数据卖出去是客户的风险、采集是你的责任；三是别接「独家供应」条款，一家客户需求一停，团队就断粮。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>先接一个最小单：找一家刚融资、在招数据采集岗的公司，问能不能先做 200 条厨房与桌面操作的第一视角视频，用这一单跑通规范、质检和结算。</p></div>
+            </div>
+            <a class="opp-link" href="https://36kr.com/p/4090617423386505" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+        <div class="modal" id="opp-modal-3">
+          <div class="modal-mask" onclick="closeOpp(3)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(3)" title="关闭">×</button>
+            <div class="modal-tag">外贸·服务型</div>
+            <h3 class="modal-title">TikTok Shop 东南亚店铺评分申诉代办</h3>
+            <p class="modal-signal">信号依据：TikTok Shop 11月26日更新泰国、马来西亚、菲律宾、越南、印尼五站店铺评分申诉规则，12月1日起向所有卖家开放：差评率、卖家责任退换货率、快速发货率等6项指标可申诉，同一订单同一指标最多3次，单张工单最多30单，审核约3个日历日。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>东南亚五站有店、评分被差评或物流异常拖下来的中小跨境卖家，尤其是做铺货、走小包物流的团队。触达渠道是跨境卖家社群、服务商群、以及做店铺代运营的同行。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>评分直接决定流量和活动报名资格，一星差评拉低分之后卖家自己申诉往往材料不合规、批量提交被打回。卖家缺的不是申诉按钮，是「哪30单值得打、每个指标要交什么证据」的判断。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>不需要外语团队也不需要囤货，核心是按指标分类拉单、整理截图与物流轨迹、写申诉理由；AI 能把几百条订单描述和证据快速归类成工单，一个人一天能处理数张。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低。启动成本主要是人力与工具订阅，几百元级别（估算）；若买第三方订单导出工具，月费约一两百元。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>别承诺申诉成功率——规则写明平台审核后自行裁定，同一指标三次机会用完就没了，把「三次机会」当卖点猛打最容易翻车。第二个坑是卖家责任退换货率这类指标根源在选品和包装，申诉只救一时，不改善就月月复发。第三个坑是账号安全：要后台权限就得签保密与权限范围，别要主账号密码，用子账号。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>找两家东南亚站卖家，各免费做一张工单（30单以内），把6项指标里最容易过的先打掉，用一次实际结果换长期服务。</p></div>
+            </div>
+            <a class="opp-link" href="https://www.163.com/dy/article/LCVI8PBN0538BNYC.html" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+
+<button class="to-top" id="toTop" title="回到顶部">↑</button>
+<script>
+(function(){
+  var btn=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    btn.classList.toggle('show', window.scrollY>520);
+  });
+  btn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.openOpp=function(i){document.getElementById('opp-modal-'+i).classList.add('show')};
+  window.closeOpp=function(i){document.getElementById('opp-modal-'+i).classList.remove('show')};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){document.querySelectorAll('.modal.show').forEach(function(m){m.classList.remove('show')})}
+  });
+})();
+</script>
+</body>
+</html>
