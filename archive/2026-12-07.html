@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI HOT 日报 · 2026年12月7日 星期一</title>
+<style>
+:root{
+  --bg:#0c0e14; --bg2:#11141d; --card:#161a25; --card2:#1b2030;
+  --bd:#232a3a; --tx:#e7ecf5; --mut:#9aa6bd; --mut2:#6b768c;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:radial-gradient(1200px 600px at 80% -10%,#1a1f33 0%,var(--bg) 55%) fixed,var(--bg);
+  color:var(--tx); line-height:1.6; padding-bottom:80px;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* HERO */
+.hero{padding:54px 0 26px;text-align:center}
+.kicker{
+  display:inline-block;font-size:13px;letter-spacing:3px;color:var(--mut);
+  border:1px solid var(--bd);border-radius:999px;padding:5px 16px;margin-bottom:18px;
+  background:rgba(255,255,255,.02)
+}
+.hero h1{
+  font-size:clamp(34px,6vw,60px);font-weight:800;letter-spacing:-1px;line-height:1.1;
+  background:linear-gradient(92deg,#a78bfa 0%,#60a5fa 38%,#34d399 70%,#f472b6 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero .date{font-size:clamp(16px,2.4vw,22px);color:var(--tx);font-weight:600;margin-top:10px}
+.hero .sub{color:var(--mut);font-size:14px;margin-top:6px}
+.hero .meta{color:var(--mut2);font-size:13px;margin-top:4px}
+.hstats{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+.hstat{
+  background:linear-gradient(180deg,var(--card),var(--card2));
+  border:1px solid var(--bd);border-radius:16px;padding:16px 22px;min-width:148px;
+  display:flex;flex-direction:column;align-items:center;gap:2px;
+  border-top:3px solid var(--c);
+}
+.hstat-emoji{font-size:22px}
+.hstat-num{font-size:30px;font-weight:800;color:var(--c);line-height:1.1}
+.hstat-label{font-size:12.5px;color:var(--mut)}
+
+/* NAV */
+.nav{
+  position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);
+  background:rgba(12,14,20,.82);border-bottom:1px solid var(--bd);
+  margin-top:14px;
+}
+.nav-inner{display:flex;flex-wrap:wrap;gap:6px;padding:11px 20px;max-width:1180px;margin:0 auto}
+.nav-link{
+  display:inline-flex;align-items:center;gap:7px;font-size:13.5px;color:var(--mut);
+  padding:7px 13px;border:1px solid var(--bd);border-radius:999px;
+  transition:.18s;background:rgba(255,255,255,.02)
+}
+.nav-link:hover{color:var(--tx);border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
+.nav-link .dot{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.nav-link .cnt{font-size:11px;color:var(--mut2);background:rgba(255,255,255,.05);border-radius:999px;padding:1px 7px}
+
+/* SECTIONS */
+.section{padding:38px 0 6px;scroll-margin-top:64px}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.sec-emoji{font-size:26px}
+.sec-title{font-size:23px;font-weight:750}
+.sec-cnt{margin-left:auto;font-size:13px;color:var(--mut);
+  border:1px solid var(--bd);border-radius:999px;padding:3px 12px;background:rgba(255,255,255,.02)}
+.sec-title::after{content:"";display:block;height:3px;width:46px;margin-top:6px;border-radius:3px;background:var(--c)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.card{
+  background:linear-gradient(180deg,var(--card),var(--card2));
+  border:1px solid var(--bd);border-radius:16px;padding:18px 18px 16px;
+  display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden;
+  transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease
+}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--c);opacity:.85}
+.card:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 14px 34px -16px var(--c)}
+.card-top{display:flex;align-items:center;gap:10px}
+.badge{
+  font-size:14px;font-weight:800;color:var(--c);min-width:38px;height:30px;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:color-mix(in srgb,var(--c) 14%,transparent);
+  border:1px solid color-mix(in srgb,var(--c) 40%,transparent);border-radius:9px
+}
+.chip{
+  font-size:12px;color:var(--mut);background:rgba(255,255,255,.04);
+  border:1px solid var(--bd);border-radius:999px;padding:4px 11px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%
+}
+.card-title{font-size:16.5px;font-weight:700;line-height:1.42}
+.card-title a{transition:.15s}
+.card-title a:hover{color:var(--c)}
+.card-sum{font-size:14px;color:var(--mut);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  border-top:1px solid var(--bd);padding-top:11px;margin-top:2px}
+.time{font-size:12.5px;color:var(--mut2)}
+.orig{font-size:13px;font-weight:600;color:var(--c);
+  border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:9px;padding:5px 12px;
+  transition:.15s;white-space:nowrap}
+.orig:hover{background:var(--c);color:#0c0e14}
+.card.opp{background:linear-gradient(180deg,#1a1526,#211a2e)}
+.opp-btn{
+  font-size:13px;font-weight:600;color:#f59e0b;cursor:pointer;
+  background:color-mix(in srgb,#f59e0b 12%,transparent);
+  border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);border-radius:9px;
+  padding:6px 14px;transition:.15s;font-family:inherit
+}
+.opp-btn:hover{background:#f59e0b;color:#0c0e14}
+
+/* 商机详情模态框 */
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.show{display:flex}
+.modal-mask{position:absolute;inset:0;background:rgba(6,8,14,.72);backdrop-filter:blur(4px)}
+.modal-box{
+  position:relative;max-width:600px;width:100%;max-height:86vh;overflow:auto;
+  background:linear-gradient(180deg,#1b2030,#151927);
+  border:1px solid color-mix(in srgb,#f59e0b 40%,var(--bd));border-radius:18px;
+  padding:24px 26px;box-shadow:0 24px 60px -20px rgba(0,0,0,.6)
+}
+.modal-close{
+  position:absolute;top:14px;right:16px;width:34px;height:34px;border-radius:10px;
+  background:rgba(255,255,255,.06);border:1px solid var(--bd);color:var(--mut);
+  font-size:19px;line-height:1;cursor:pointer;transition:.15s
+}
+.modal-close:hover{color:var(--tx);border-color:var(--mut)}
+.modal-tag{display:inline-block;font-size:12px;color:#f59e0b;border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);
+  border-radius:999px;padding:3px 12px;background:color-mix(in srgb,#f59e0b 10%,transparent);margin-bottom:10px}
+.modal-title{font-size:21px;font-weight:750;line-height:1.35;margin-bottom:8px}
+.modal-signal{font-size:13.5px;color:var(--mut);background:rgba(255,255,255,.03);
+  border:1px solid var(--bd);border-radius:12px;padding:10px 14px;margin-bottom:16px}
+.modal-body{display:flex;flex-direction:column;gap:14px}
+.mrow{display:flex;flex-direction:column;gap:4px}
+.mk{font-size:12.5px;font-weight:600;color:#f59e0b;letter-spacing:.5px}
+.mrow p{font-size:14px;color:var(--tx);line-height:1.65;white-space:pre-line}
+.mrow.warn{border-left:3px solid #f87171;background:rgba(248,113,113,.06);
+  border-radius:0 10px 10px 0;padding:6px 14px 8px 12px;margin-left:2px}
+.mk.warn{color:#f87171}
+.opp-link{display:inline-block;margin-top:18px;font-size:13.5px;font-weight:600;color:#f59e0b;
+  border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);border-radius:9px;padding:7px 14px;transition:.15s}
+.opp-link:hover{background:#f59e0b;color:#0c0e14}
+
+/* FOOTER */
+.foot{margin-top:46px;padding:22px 0 8px;border-top:1px solid var(--bd);
+  color:var(--mut2);font-size:13px;text-align:center;line-height:1.9}
+.foot a{color:var(--mut)}
+.to-top{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:linear-gradient(135deg,#a78bfa,#60a5fa);color:#0c0e14;font-size:20px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 10px 26px -10px #60a5fa;opacity:0;pointer-events:none;transition:.25s;z-index:30
+}
+.to-top.show{opacity:1;pointer-events:auto}
+@media(max-width:560px){.hstat{min-width:44%}.hero{padding-top:38px}}
+</style>
+</head>
+<body>
+<header class="hero wrap">
+  <span class="kicker">AI · HOT · DAILY</span>
+  <h1>AI HOT 日报</h1>
+  <div class="date">2026年12月7日 星期一</div>
+  <div class="sub">今日 AI 圈精选 · 共 7 条</div>
+  <div class="meta">生成于 12月7日 08:00（北京时间） ｜ 收录区间 12月6日 08:00（北京时间） – 12月7日 08:00（北京时间）</div>
+  <div class="hstats"><div class="hstat" style="--c:#34d399"><span class="hstat-emoji">📊</span><span class="hstat-num">5</span><span class="hstat-label">行业动态</span></div><div class="hstat" style="--c:#f472b6"><span class="hstat-emoji">💡</span><span class="hstat-num">2</span><span class="hstat-label">技巧与观点</span></div><div class="hstat" style="--c:#f59e0b"><span class="hstat-emoji">💡</span><span class="hstat-num">3</span><span class="hstat-label">今日商机</span></div></div>
+</header>
+
+<nav class="nav"><div class="nav-inner"><a class="nav-link" href="#sec-industry" style="--c:#34d399"><span class="dot"></span>行业动态<span class="cnt">5</span></a><a class="nav-link" href="#sec-tips" style="--c:#f472b6"><span class="dot"></span>技巧与观点<span class="cnt">2</span></a><a class="nav-link" href="#sec-opportunities" style="--c:#f59e0b"><span class="dot"></span>今日商机<span class="cnt">3</span></a></div></nav>
+
+<main class="wrap">
+
+    <section id="sec-industry" class="section" style="--c:#34d399">
+      <div class="sec-head">
+        <span class="sec-emoji">📊</span>
+        <h2 class="sec-title">行业动态</h2>
+        <span class="sec-cnt">5 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">01</span>
+            <span class="chip" title="The Decoder：AI News（RSS）">The Decoder：AI News（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/" target="_blank" rel="noopener noreferrer">Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金</a>
+          </h3>
+          <p class="card-sum">Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月7日 星期一</span>
+            <a class="orig" href="https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">02</span>
+            <span class="chip" title="IT之家·人工智能">IT之家·人工智能</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.ithome.com/1/037/798.htm" target="_blank" rel="noopener noreferrer">消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究</a>
+          </h3>
+          <p class="card-sum">据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月7日 星期一</span>
+            <a class="orig" href="https://www.ithome.com/1/037/798.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">03</span>
+            <span class="chip" title="X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)">X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/ClementDelangue/status/2129624519023469036" target="_blank" rel="noopener noreferrer">Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频</a>
+          </h3>
+          <p class="card-sum">Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月7日 星期一</span>
+            <a class="orig" href="https://x.com/ClementDelangue/status/2129624519023469036" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">04</span>
+            <span class="chip" title="X：Francois Chollet (@fchollet)">X：Francois Chollet (@fchollet)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/fchollet/status/2129285542634570186" target="_blank" rel="noopener noreferrer">François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全</a>
+          </h3>
+          <p class="card-sum">François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月7日 星期一</span>
+            <a class="orig" href="https://x.com/fchollet/status/2129285542634570186" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">05</span>
+            <span class="chip" title="X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)">X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/mustafasuleyman/status/2129628585657094295" target="_blank" rel="noopener noreferrer">YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成</a>
+          </h3>
+          <p class="card-sum">Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月7日 星期一</span>
+            <a class="orig" href="https://x.com/mustafasuleyman/status/2129628585657094295" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-tips" class="section" style="--c:#f472b6">
+      <div class="sec-head">
+        <span class="sec-emoji">💡</span>
+        <h2 class="sec-title">技巧与观点</h2>
+        <span class="sec-cnt">2 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#f472b6">
+          <div class="card-top">
+            <span class="badge">06</span>
+            <span class="chip" title="X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/adocomplete/status/2129653467438624817" target="_blank" rel="noopener noreferrer">Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成</a>
+          </h3>
+          <p class="card-sum">Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月7日 星期一</span>
+            <a class="orig" href="https://x.com/adocomplete/status/2129653467438624817" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#f472b6">
+          <div class="card-top">
+            <span class="badge">07</span>
+            <span class="chip" title="X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/adocomplete/status/2129365260142551501" target="_blank" rel="noopener noreferrer">Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude</a>
+          </h3>
+          <p class="card-sum">Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月7日 星期一</span>
+            <a class="orig" href="https://x.com/adocomplete/status/2129365260142551501" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+
+    <section id="sec-opportunities" class="section" style="--c:#f59e0b">
+      <div class="sec-head">
+        <span class="sec-emoji">💡</span>
+        <h2 class="sec-title">今日商机</h2>
+        <span class="sec-cnt">3 条</span>
+      </div>
+      <div class="grid">
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 01</span>
+            <span class="chip">外贸·硬截止窗口期</span>
+          </div>
+          <h3 class="card-title">SHEIN 欧洲功能性服饰的 PFAS 证书补位</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>上海跨境电子商务行业协会 12/2 汇总：SHEIN 欧洲站 PFAS 管控，含防水、防风、防油、防泼溅、防污功能或宣传的非纺织服装类商品须备 PFAS 检测报告与自我符合性声明，12/15 起未上传无法上架，12/30 存量商品下架</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(1)">查看分析</button>
+          </div>
+        </article>
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 02</span>
+            <span class="chip">国内·政策窗口期</span>
+          </div>
+          <h3 class="card-title">商场智能体验区的「体验—试购—补贴申领」一条线</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>湖南省商务厅 12/7：六部门联合启动「人工智能进万家」，重点推智能家居、智能穿戴、陪伴服务机器人、适老化智能产品进家庭，省里正牵头研究「人工智能+消费」实施方案，支持商场建智能消费体验区、智慧门店，打通体验、试购与补贴申领</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(2)">查看分析</button>
+          </div>
+        </article>
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 03</span>
+            <span class="chip">国内·内容服务型</span>
+          </div>
+          <h3 class="card-title">内容团队的 AI 配乐替换与授权台账</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>12/6–7 YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成；36氪 12/5 复盘「音乐流媒体平台对 AI 祛魅」，AI 从现行秩序的颠覆者退化成需要被治理的变量</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(3)">查看分析</button>
+          </div>
+        </article></div>
+    </section>
+</main>
+
+<footer class="foot wrap">
+  本日报共 <b style="color:var(--mut)">7</b> 条 ｜ 数据来源：公开资讯渠道自动化聚合，每条附原文出处<br>
+  生成于 12月7日 08:00（北京时间） ｜ 收录区间 12月6日 08:00（北京时间） – 12月7日 08:00（北京时间）
+</footer>
+
+
+        <div class="modal" id="opp-modal-1">
+          <div class="modal-mask" onclick="closeOpp(1)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(1)" title="关闭">×</button>
+            <div class="modal-tag">外贸·硬截止窗口期</div>
+            <h3 class="modal-title">SHEIN 欧洲功能性服饰的 PFAS 证书补位</h3>
+            <p class="modal-signal">信号依据：上海跨境电子商务行业协会 12/2 汇总：SHEIN 欧洲站 PFAS 管控，含防水、防风、防油、防泼溅、防污功能或宣传的非纺织服装类商品须备 PFAS 检测报告与自我符合性声明，12/15 起未上传无法上架，12/30 存量商品下架</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>做雨衣、冲锋衣配件、户外装备、防水箱包的非纺织类卖家，集中在 SHEIN 欧洲站；触达走跨境卖家社群、SHEIN 商家论坛、1688 产业带卖家群</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>检测报告从送样到出结果按周算，卖家自己排队赶不上 12/15；代办方把品类筛查、送样、声明文件三件事并成一条线，让链接先活着</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>2-4 人足够：一人对接检测机构与报价、一人做品类筛查和文件、一人跟卖家沟通，不需要实验室资质。适合有跨境供应链或检测行业关系的人，纯新手先做筛查诊断再接单</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低。启动主要是检测机构合作洽谈与一份品类自查清单，估算前期投入 3000–8000 元，样品送检垫资另计、按单收</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>最大的坑是把自己说成能「保证通过」——检测结果由实验室出，你只能保证流程不漏项；另一坑是低价接单后垫付检测费，卖家跑单就砸在自己手上，务必先收定金再送样</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>第一周列一张「含防水防风防泼溅宣称的非纺织品类」自查表，找 2 家检测机构问清 PFAS 报告周期与单价，再发给 30 个 SHEIN 欧洲站卖家</p></div>
+            </div>
+            <a class="opp-link" href="https://www.scea.co/trends/show/id/4446.html" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+        <div class="modal" id="opp-modal-2">
+          <div class="modal-mask" onclick="closeOpp(2)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(2)" title="关闭">×</button>
+            <div class="modal-tag">国内·政策窗口期</div>
+            <h3 class="modal-title">商场智能体验区的「体验—试购—补贴申领」一条线</h3>
+            <p class="modal-signal">信号依据：湖南省商务厅 12/7：六部门联合启动「人工智能进万家」，重点推智能家居、智能穿戴、陪伴服务机器人、适老化智能产品进家庭，省里正牵头研究「人工智能+消费」实施方案，支持商场建智能消费体验区、智慧门店，打通体验、试购与补贴申领</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>地市级商场的运营方、智能家居与适老化产品经销商、本地养老服务机构；触达走商场招商部、家电连锁区域公司、地市商务局公示的促消费活动名单</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>政策给了场地和补贴，商场缺的是「怎么让人愿意坐下来试」的内容和流程；把体验动线、讲解话术、申领指引做成一包，一次投入能用在全省 200 场活动里</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>不需要硬件研发，卖的是内容与流程设计：一人写适老化产品的讲解脚本、一人做陈列与申领指引、一人跑商场对接，3 人以内可交付一个商场</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低。主要是差旅与打样物料，估算单个商场项目投入 5000–1.5 万元，按项目报价</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>别把它做成「智能家居方案商」——一旦承诺设备安装和售后，就从服务变成工程，垫资和维保会把小团队拖死；另外补贴资格与核销规则由地方定，各市口径不同，不要拿一个城市的方案套全省</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>第一周挑本地 3 家已在做促消费活动的商场，带一份「适老化产品体验区 7 天动线方案」去谈，先做一场不收费的试运行</p></div>
+            </div>
+            <a class="opp-link" href="https://swt.hunan.gov.cn/swt/hnswt/mt/202612/t20261207_911491114077520640.html" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+        <div class="modal" id="opp-modal-3">
+          <div class="modal-mask" onclick="closeOpp(3)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(3)" title="关闭">×</button>
+            <div class="modal-tag">国内·内容服务型</div>
+            <h3 class="modal-title">内容团队的 AI 配乐替换与授权台账</h3>
+            <p class="modal-signal">信号依据：12/6–7 YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成；36氪 12/5 复盘「音乐流媒体平台对 AI 祛魅」，AI 从现行秩序的颠覆者退化成需要被治理的变量</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>跑海外平台的短视频号、短剧与播客团队、做 AI 音乐账号的创作者；触达走创作者社群、短剧承制群、剪辑外包群</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>过去 AI 生成的 BGM 是零成本，现在可能一分钱分成拿不到、还有被判违规的风险；客户要的是一个可查的替换方案——哪条视频用了哪首、授没授权、能不能算钱</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>本质是内容运营加表格管理，不需要音乐专业背景：一人做曲库筛选与授权登记、一人批量替换与复检、一人对接客户，2 人就能跑</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低。曲库订阅与批量处理工具是主要支出，估算每月 500–1500 元，人工按条计价</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>别承诺「换成授权曲就一定能拿到分成」——分成规则在平台手上，你只能保证来源可查；另一坑是客户以为你卖曲库，实际交付的是台账和替换，合同里要写清交付物是清单不是版权</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>第一周先给朋友的一个号做 30 条视频的配乐体检，出一份「AI 生成、授权不明、可商用」三分类台账当样品</p></div>
+            </div>
+            <a class="opp-link" href="https://36kr.com/" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+
+<button class="to-top" id="toTop" title="回到顶部">↑</button>
+<script>
+(function(){
+  var btn=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    btn.classList.toggle('show', window.scrollY>520);
+  });
+  btn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.openOpp=function(i){document.getElementById('opp-modal-'+i).classList.add('show')};
+  window.closeOpp=function(i){document.getElementById('opp-modal-'+i).classList.remove('show')};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){document.querySelectorAll('.modal.show').forEach(function(m){m.classList.remove('show')})}
+  });
+})();
+</script>
+</body>
+</html>
