@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI HOT 日报 · 2026年12月8日 星期二</title>
+<style>
+:root{
+  --bg:#0c0e14; --bg2:#11141d; --card:#161a25; --card2:#1b2030;
+  --bd:#232a3a; --tx:#e7ecf5; --mut:#9aa6bd; --mut2:#6b768c;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:radial-gradient(1200px 600px at 80% -10%,#1a1f33 0%,var(--bg) 55%) fixed,var(--bg);
+  color:var(--tx); line-height:1.6; padding-bottom:80px;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* HERO */
+.hero{padding:54px 0 26px;text-align:center}
+.kicker{
+  display:inline-block;font-size:13px;letter-spacing:3px;color:var(--mut);
+  border:1px solid var(--bd);border-radius:999px;padding:5px 16px;margin-bottom:18px;
+  background:rgba(255,255,255,.02)
+}
+.hero h1{
+  font-size:clamp(34px,6vw,60px);font-weight:800;letter-spacing:-1px;line-height:1.1;
+  background:linear-gradient(92deg,#a78bfa 0%,#60a5fa 38%,#34d399 70%,#f472b6 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero .date{font-size:clamp(16px,2.4vw,22px);color:var(--tx);font-weight:600;margin-top:10px}
+.hero .sub{color:var(--mut);font-size:14px;margin-top:6px}
+.hero .meta{color:var(--mut2);font-size:13px;margin-top:4px}
+.hstats{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+.hstat{
+  background:linear-gradient(180deg,var(--card),var(--card2));
+  border:1px solid var(--bd);border-radius:16px;padding:16px 22px;min-width:148px;
+  display:flex;flex-direction:column;align-items:center;gap:2px;
+  border-top:3px solid var(--c);
+}
+.hstat-emoji{font-size:22px}
+.hstat-num{font-size:30px;font-weight:800;color:var(--c);line-height:1.1}
+.hstat-label{font-size:12.5px;color:var(--mut)}
+
+/* NAV */
+.nav{
+  position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);
+  background:rgba(12,14,20,.82);border-bottom:1px solid var(--bd);
+  margin-top:14px;
+}
+.nav-inner{display:flex;flex-wrap:wrap;gap:6px;padding:11px 20px;max-width:1180px;margin:0 auto}
+.nav-link{
+  display:inline-flex;align-items:center;gap:7px;font-size:13.5px;color:var(--mut);
+  padding:7px 13px;border:1px solid var(--bd);border-radius:999px;
+  transition:.18s;background:rgba(255,255,255,.02)
+}
+.nav-link:hover{color:var(--tx);border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
+.nav-link .dot{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.nav-link .cnt{font-size:11px;color:var(--mut2);background:rgba(255,255,255,.05);border-radius:999px;padding:1px 7px}
+
+/* SECTIONS */
+.section{padding:38px 0 6px;scroll-margin-top:64px}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.sec-emoji{font-size:26px}
+.sec-title{font-size:23px;font-weight:750}
+.sec-cnt{margin-left:auto;font-size:13px;color:var(--mut);
+  border:1px solid var(--bd);border-radius:999px;padding:3px 12px;background:rgba(255,255,255,.02)}
+.sec-title::after{content:"";display:block;height:3px;width:46px;margin-top:6px;border-radius:3px;background:var(--c)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.card{
+  background:linear-gradient(180deg,var(--card),var(--card2));
+  border:1px solid var(--bd);border-radius:16px;padding:18px 18px 16px;
+  display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden;
+  transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease
+}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--c);opacity:.85}
+.card:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 14px 34px -16px var(--c)}
+.card-top{display:flex;align-items:center;gap:10px}
+.badge{
+  font-size:14px;font-weight:800;color:var(--c);min-width:38px;height:30px;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:color-mix(in srgb,var(--c) 14%,transparent);
+  border:1px solid color-mix(in srgb,var(--c) 40%,transparent);border-radius:9px
+}
+.chip{
+  font-size:12px;color:var(--mut);background:rgba(255,255,255,.04);
+  border:1px solid var(--bd);border-radius:999px;padding:4px 11px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%
+}
+.card-title{font-size:16.5px;font-weight:700;line-height:1.42}
+.card-title a{transition:.15s}
+.card-title a:hover{color:var(--c)}
+.card-sum{font-size:14px;color:var(--mut);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  border-top:1px solid var(--bd);padding-top:11px;margin-top:2px}
+.time{font-size:12.5px;color:var(--mut2)}
+.orig{font-size:13px;font-weight:600;color:var(--c);
+  border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:9px;padding:5px 12px;
+  transition:.15s;white-space:nowrap}
+.orig:hover{background:var(--c);color:#0c0e14}
+.card.opp{background:linear-gradient(180deg,#1a1526,#211a2e)}
+.opp-btn{
+  font-size:13px;font-weight:600;color:#f59e0b;cursor:pointer;
+  background:color-mix(in srgb,#f59e0b 12%,transparent);
+  border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);border-radius:9px;
+  padding:6px 14px;transition:.15s;font-family:inherit
+}
+.opp-btn:hover{background:#f59e0b;color:#0c0e14}
+
+/* 商机详情模态框 */
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.show{display:flex}
+.modal-mask{position:absolute;inset:0;background:rgba(6,8,14,.72);backdrop-filter:blur(4px)}
+.modal-box{
+  position:relative;max-width:600px;width:100%;max-height:86vh;overflow:auto;
+  background:linear-gradient(180deg,#1b2030,#151927);
+  border:1px solid color-mix(in srgb,#f59e0b 40%,var(--bd));border-radius:18px;
+  padding:24px 26px;box-shadow:0 24px 60px -20px rgba(0,0,0,.6)
+}
+.modal-close{
+  position:absolute;top:14px;right:16px;width:34px;height:34px;border-radius:10px;
+  background:rgba(255,255,255,.06);border:1px solid var(--bd);color:var(--mut);
+  font-size:19px;line-height:1;cursor:pointer;transition:.15s
+}
+.modal-close:hover{color:var(--tx);border-color:var(--mut)}
+.modal-tag{display:inline-block;font-size:12px;color:#f59e0b;border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);
+  border-radius:999px;padding:3px 12px;background:color-mix(in srgb,#f59e0b 10%,transparent);margin-bottom:10px}
+.modal-title{font-size:21px;font-weight:750;line-height:1.35;margin-bottom:8px}
+.modal-signal{font-size:13.5px;color:var(--mut);background:rgba(255,255,255,.03);
+  border:1px solid var(--bd);border-radius:12px;padding:10px 14px;margin-bottom:16px}
+.modal-body{display:flex;flex-direction:column;gap:14px}
+.mrow{display:flex;flex-direction:column;gap:4px}
+.mk{font-size:12.5px;font-weight:600;color:#f59e0b;letter-spacing:.5px}
+.mrow p{font-size:14px;color:var(--tx);line-height:1.65;white-space:pre-line}
+.mrow.warn{border-left:3px solid #f87171;background:rgba(248,113,113,.06);
+  border-radius:0 10px 10px 0;padding:6px 14px 8px 12px;margin-left:2px}
+.mk.warn{color:#f87171}
+.opp-link{display:inline-block;margin-top:18px;font-size:13.5px;font-weight:600;color:#f59e0b;
+  border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);border-radius:9px;padding:7px 14px;transition:.15s}
+.opp-link:hover{background:#f59e0b;color:#0c0e14}
+
+/* FOOTER */
+.foot{margin-top:46px;padding:22px 0 8px;border-top:1px solid var(--bd);
+  color:var(--mut2);font-size:13px;text-align:center;line-height:1.9}
+.foot a{color:var(--mut)}
+.to-top{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:linear-gradient(135deg,#a78bfa,#60a5fa);color:#0c0e14;font-size:20px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 10px 26px -10px #60a5fa;opacity:0;pointer-events:none;transition:.25s;z-index:30
+}
+.to-top.show{opacity:1;pointer-events:auto}
+@media(max-width:560px){.hstat{min-width:44%}.hero{padding-top:38px}}
+</style>
+</head>
+<body>
+<header class="hero wrap">
+  <span class="kicker">AI · HOT · DAILY</span>
+  <h1>AI HOT 日报</h1>
+  <div class="date">2026年12月8日 星期二</div>
+  <div class="sub">今日 AI 圈精选 · 共 12 条</div>
+  <div class="meta">生成于 12月8日 08:00（北京时间） ｜ 收录区间 12月7日 08:00（北京时间） – 12月8日 08:00（北京时间）</div>
+  <div class="hstats"><div class="hstat" style="--c:#a78bfa"><span class="hstat-emoji">🧠</span><span class="hstat-num">1</span><span class="hstat-label">模型发布/更新</span></div><div class="hstat" style="--c:#60a5fa"><span class="hstat-emoji">🚀</span><span class="hstat-num">2</span><span class="hstat-label">产品发布/更新</span></div><div class="hstat" style="--c:#34d399"><span class="hstat-emoji">📊</span><span class="hstat-num">4</span><span class="hstat-label">行业动态</span></div><div class="hstat" style="--c:#fbbf24"><span class="hstat-emoji">📄</span><span class="hstat-num">2</span><span class="hstat-label">论文研究</span></div><div class="hstat" style="--c:#f472b6"><span class="hstat-emoji">💡</span><span class="hstat-num">3</span><span class="hstat-label">技巧与观点</span></div><div class="hstat" style="--c:#f59e0b"><span class="hstat-emoji">💡</span><span class="hstat-num">3</span><span class="hstat-label">今日商机</span></div></div>
+</header>
+
+<nav class="nav"><div class="nav-inner"><a class="nav-link" href="#sec-models" style="--c:#a78bfa"><span class="dot"></span>模型发布/更新<span class="cnt">1</span></a><a class="nav-link" href="#sec-products" style="--c:#60a5fa"><span class="dot"></span>产品发布/更新<span class="cnt">2</span></a><a class="nav-link" href="#sec-industry" style="--c:#34d399"><span class="dot"></span>行业动态<span class="cnt">4</span></a><a class="nav-link" href="#sec-papers" style="--c:#fbbf24"><span class="dot"></span>论文研究<span class="cnt">2</span></a><a class="nav-link" href="#sec-tips" style="--c:#f472b6"><span class="dot"></span>技巧与观点<span class="cnt">3</span></a><a class="nav-link" href="#sec-opportunities" style="--c:#f59e0b"><span class="dot"></span>今日商机<span class="cnt">3</span></a></div></nav>
+
+<main class="wrap">
+
+    <section id="sec-models" class="section" style="--c:#a78bfa">
+      <div class="sec-head">
+        <span class="sec-emoji">🧠</span>
+        <h2 class="sec-title">模型发布/更新</h2>
+        <span class="sec-cnt">1 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#a78bfa">
+          <div class="card-top">
+            <span class="badge">01</span>
+            <span class="chip" title="X：蚂蚁百灵 (@AntLingAGI)">X：蚂蚁百灵 (@AntLingAGI)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/AntLingAGI/status/2129983905034100982" target="_blank" rel="noopener noreferrer">蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型</a>
+          </h3>
+          <p class="card-sum">蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月8日 星期二</span>
+            <a class="orig" href="https://x.com/AntLingAGI/status/2129983905034100982" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-products" class="section" style="--c:#60a5fa">
+      <div class="sec-head">
+        <span class="sec-emoji">🚀</span>
+        <h2 class="sec-title">产品发布/更新</h2>
+        <span class="sec-cnt">2 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#60a5fa">
+          <div class="card-top">
+            <span class="badge">02</span>
+            <span class="chip" title="GitHub Blog">GitHub Blog</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" target="_blank" rel="noopener noreferrer">GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一</a>
+          </h3>
+          <p class="card-sum">GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月8日 星期二</span>
+            <a class="orig" href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#60a5fa">
+          <div class="card-top">
+            <span class="badge">03</span>
+            <span class="chip" title="Goodfire Research（网页）">Goodfire Research（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.goodfire.com/research/kimi-k3-1-monitors" target="_blank" rel="noopener noreferrer">Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统</a>
+          </h3>
+          <p class="card-sum">Goodfire Research 发布一套针对 Kimi K3.1 Pro 的安全监控器，基于读取模型内部激活的 a…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月8日 星期二</span>
+            <a class="orig" href="https://www.goodfire.com/research/kimi-k3-1-monitors" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-industry" class="section" style="--c:#34d399">
+      <div class="sec-head">
+        <span class="sec-emoji">📊</span>
+        <h2 class="sec-title">行业动态</h2>
+        <span class="sec-cnt">4 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">04</span>
+            <span class="chip" title="公众号：数字生命卡兹克">公众号：数字生命卡兹克</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw" target="_blank" rel="noopener noreferrer">AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元</a>
+          </h3>
+          <p class="card-sum">作者梳理了近期AI与密码学危机的完整时间线。</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月8日 星期二</span>
+            <a class="orig" href="https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">05</span>
+            <span class="chip" title="TechCrunch：AI（RSS）">TechCrunch：AI（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/" target="_blank" rel="noopener noreferrer">Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶</a>
+          </h3>
+          <p class="card-sum">TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月8日 星期二</span>
+            <a class="orig" href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">06</span>
+            <span class="chip" title="TechCrunch：AI（RSS）">TechCrunch：AI（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/" target="_blank" rel="noopener noreferrer">OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录</a>
+          </h3>
+          <p class="card-sum">OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月8日 星期二</span>
+            <a class="orig" href="https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">07</span>
+            <span class="chip" title="Suno：Blog（网页）">Suno：Blog（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem" target="_blank" rel="noopener noreferrer">Suno 发布 AI 音乐与人类创作变现原则，将推出 Liner Notes 和 human-authored 徽章</a>
+          </h3>
+          <p class="card-sum">Suno 公布一套以人类创作为中心的 AI 音乐变现原则，表示认同 YouTube 等流媒体平台将纯 AI 生成曲目排…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月8日 星期二</span>
+            <a class="orig" href="https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-papers" class="section" style="--c:#fbbf24">
+      <div class="sec-head">
+        <span class="sec-emoji">📄</span>
+        <h2 class="sec-title">论文研究</h2>
+        <span class="sec-cnt">2 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#fbbf24">
+          <div class="card-top">
+            <span class="badge">08</span>
+            <span class="chip" title="英国 AI Security Institute：Blog（网页）">英国 AI Security Institute：Blog（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people" target="_blank" rel="noopener noreferrer">英国 AISI 总结 AI 系统影响人类能力的研究发现</a>
+          </h3>
+          <p class="card-sum">英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月8日 星期二</span>
+            <a class="orig" href="https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#fbbf24">
+          <div class="card-top">
+            <span class="badge">09</span>
+            <span class="chip" title="Anthropic：Research（发表成果 · 网页）">Anthropic：Research（发表成果 · 网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.anthropic.com/research/social-science-rct" target="_blank" rel="noopener noreferrer">Anthropic 随机对照试验：Claude Code 能否加速社会科学研究</a>
+          </h3>
+          <p class="card-sum">Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude …</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月8日 星期二</span>
+            <a class="orig" href="https://www.anthropic.com/research/social-science-rct" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-tips" class="section" style="--c:#f472b6">
+      <div class="sec-head">
+        <span class="sec-emoji">💡</span>
+        <h2 class="sec-title">技巧与观点</h2>
+        <span class="sec-cnt">3 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#f472b6">
+          <div class="card-top">
+            <span class="badge">10</span>
+            <span class="chip" title="OpenRouter：Announcements（RSS）">OpenRouter：Announcements（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://openrouter.ai/blog/insights/deepseek-vs-claude/" target="_blank" rel="noopener noreferrer">OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量</a>
+          </h3>
+          <p class="card-sum">OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月8日 星期二</span>
+            <a class="orig" href="https://openrouter.ai/blog/insights/deepseek-vs-claude/" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#f472b6">
+          <div class="card-top">
+            <span class="badge">11</span>
+            <span class="chip" title="Claude：Blog（网页）">Claude：Blog（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents" target="_blank" rel="noopener noreferrer">Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法</a>
+          </h3>
+          <p class="card-sum">Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月8日 星期二</span>
+            <a class="orig" href="https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#f472b6">
+          <div class="card-top">
+            <span class="badge">12</span>
+            <span class="chip" title="X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)">X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/poteto/status/2130046873268334977" target="_blank" rel="noopener noreferrer">Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单</a>
+          </h3>
+          <p class="card-sum">Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月8日 星期二</span>
+            <a class="orig" href="https://x.com/poteto/status/2130046873268334977" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+
+    <section id="sec-opportunities" class="section" style="--c:#f59e0b">
+      <div class="sec-head">
+        <span class="sec-emoji">💡</span>
+        <h2 class="sec-title">今日商机</h2>
+        <span class="sec-cnt">3 条</span>
+      </div>
+      <div class="grid">
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 01</span>
+            <span class="chip">国内·服务型</span>
+          </div>
+          <h3 class="card-title">抖店价格违规「限单冻款」体检与改价留痕</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>抖音电商 12 月 2 日发布《商家【价格违规】处置细则》修订意见征集（12 月 9 日截止）：严重违规处置新增商品限单、店铺限单、冻结店铺货款并停止结算，同时新增「店内其他商品经消费者反馈或平台数据判定」的连带管控依据。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(1)">查看分析</button>
+          </div>
+        </article>
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 02</span>
+            <span class="chip">国内·内容产品型</span>
+          </div>
+          <h3 class="card-title">国风 BGM 按场景定制交付</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>咪咕音乐 12 月 7 日首发自研「咕得国风音乐模型」（语义加声学双目标 Codec 配级联扩散，做东方乐曲生成与精细化编辑）；同日 Suno 发布人机创作变现原则，宣布上线 human-authored 徽章与 Liner Notes。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(2)">查看分析</button>
+          </div>
+        </article>
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 03</span>
+            <span class="chip">外贸·窗口期</span>
+          </div>
+          <h3 class="card-title">东南亚四站带货视频的本地化素材代做</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>TikTok Shop 跨境视频带货 12 月 4 日在泰国、马来西亚、新加坡、菲律宾四站开通，平台只对部分被筛中的视频做 AI 字幕本地化，且带货授权必须在视频发布前完成、发布后不可补。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(3)">查看分析</button>
+          </div>
+        </article></div>
+    </section>
+</main>
+
+<footer class="foot wrap">
+  本日报共 <b style="color:var(--mut)">12</b> 条 ｜ 数据来源：公开资讯渠道自动化聚合，每条附原文出处<br>
+  生成于 12月8日 08:00（北京时间） ｜ 收录区间 12月7日 08:00（北京时间） – 12月8日 08:00（北京时间）
+</footer>
+
+
+        <div class="modal" id="opp-modal-1">
+          <div class="modal-mask" onclick="closeOpp(1)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(1)" title="关闭">×</button>
+            <div class="modal-tag">国内·服务型</div>
+            <h3 class="modal-title">抖店价格违规「限单冻款」体检与改价留痕</h3>
+            <p class="modal-signal">信号依据：抖音电商 12 月 2 日发布《商家【价格违规】处置细则》修订意见征集（12 月 9 日截止）：严重违规处置新增商品限单、店铺限单、冻结店铺货款并停止结算，同时新增「店内其他商品经消费者反馈或平台数据判定」的连带管控依据。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>抖音小店在售商家，尤其是自己拍视频带货、单店 20–200 个链接的内容型卖家，以及做服饰、食品、日用百货的中小店铺。触达渠道是抖店商家社群、电商产业园、代运营服务商转介绍。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>过去价格违规罚的是单条链接，现在会限单、冻货款、停结算，还会因为同店其他商品被消费者投诉而连坐。卖家自己看不出哪条链接的划线价、先涨后降、限时价站不住，需要一个第三方把全店历史价格曲线拉出来逐一对照，把没依据的原价改掉、把每次改价留下记录。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>不需要开发能力：会读后台规则、会用表格、会跟老板把话说清楚就能做，AI 用来批量读规则原文和整理价格曲线。一人一天能体检一家 100 链接的店，按店收费。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低。主要是时间成本，工具用现成的表格与截图存档，首月现金支出估算 1000 元以内（剪藏工具、云盘、打印留档）。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>最大的坑是替客户承诺「改完一定不罚」——价格违规的判定口径平台不公开，你只能做证据完备性，不能做结果担保，合同里必须写清是合规建议不是免责承诺。另一个坑是客户要你直接改他后台价格，一旦改错就是你的责任，坚持只出清单和话术，后台操作由客户自己点。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>第一周先免费体检 3 家熟店，每家输出一张「高风险链接清单 + 应改原价建议 + 改价留痕表」，拿这 3 份样板去谈付费。</p></div>
+            </div>
+            <a class="opp-link" href="https://school.jinritemai.com/doudian/web/articlev0/aJuYe6T1hDwL" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+        <div class="modal" id="opp-modal-2">
+          <div class="modal-mask" onclick="closeOpp(2)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(2)" title="关闭">×</button>
+            <div class="modal-tag">国内·内容产品型</div>
+            <h3 class="modal-title">国风 BGM 按场景定制交付</h3>
+            <p class="modal-signal">信号依据：咪咕音乐 12 月 7 日首发自研「咕得国风音乐模型」（语义加声学双目标 Codec 配级联扩散，做东方乐曲生成与精细化编辑）；同日 Suno 发布人机创作变现原则，宣布上线 human-authored 徽章与 Liner Notes。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>短剧与微短剧团队、文旅景区与地方文旅号、汉服与茶饮等国风品牌、地方台栏目。触达渠道是短剧制作群、文旅新媒体代运营公司、本地广告公司分包。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>通用曲库一首国风曲子授权费高、还容易和同行撞曲，短剧一集要换 3–5 段情绪音乐，买库买不起、自己做不会。国风模型把「生成一段能用的古筝加水墨鼓点」的成本降到几块钱，剩下的价值在选段、卡点、混音和版权说明这套交付上。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>一到两人足够：一个人管生成与选段，一个人管卡点混音，按集或按项目报价。不需要音乐科班出身，但要有基本听感，纯靠模型直出会被客户听出来。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低到中。模型调用与试听设备估算每月 1000–3000 元，主要成本是一个能听的耳机和反复试错的时间。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>生成音乐的商用授权链条是这个生意最硬的一刀：模型服务条款给不给你商用、生成物是否可登记、客户拿去投流被平台判侵权算谁的，动笔前必须把平台条款逐条读完并写进合同。另一个坑是同行都能生成，只卖音频会被压到几十块一条，必须绑上「按剧情情绪分段的方案 + 授权说明」才卖得上价。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>第一周挑 3 集已有短剧，免费重做配乐并出一份情绪分段表，用对比样片去谈下个月的单。</p></div>
+            </div>
+            <a class="opp-link" href="https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+        <div class="modal" id="opp-modal-3">
+          <div class="modal-mask" onclick="closeOpp(3)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(3)" title="关闭">×</button>
+            <div class="modal-tag">外贸·窗口期</div>
+            <h3 class="modal-title">东南亚四站带货视频的本地化素材代做</h3>
+            <p class="modal-signal">信号依据：TikTok Shop 跨境视频带货 12 月 4 日在泰国、马来西亚、新加坡、菲律宾四站开通，平台只对部分被筛中的视频做 AI 字幕本地化，且带货授权必须在视频发布前完成、发布后不可补。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>已在国内或美区跑通、想开东南亚四站的中小跨境卖家（POP 商家），以及做跨境代运营的服务商。触达渠道是跨境电商卖家群、深圳与义乌的跨境服务商、TikTok Shop 官方服务商分包。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>开四站意味着同一个品的图文和视频要出四个语言版本，主图文字、字幕、口播全要换，逐条人工做根本排不开。平台只翻它自己筛中的那批视频，卖家手里的存量素材还得自己过语言关，这就是外包的空间：一次拍摄，四版交付，附授权时点清单。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>两到三人能做：一人对接与排期，一人剪辑与字幕，一人做本地化口播或配音。但要说清楚——这条对没有跨境经验的人门槛偏高，不懂站点规则容易把客户素材做废；没有外贸经验的读者，优先看前两条国内机会。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>中。翻译与配音按条计费，剪辑人力是主要支出，起步估算每月 5000–10000 元（含兼职人力），有现成剪辑能力的人可以压到 2000 元以内。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>两个硬坑：一是授权时点，发布前没挂好授权的视频事后补不了，代做方必须把「授权截图先给」写进流程，否则白做；二是别接全托管商家的活，价格被压到底还要求无限改版。另外四站语言与审美差异大，印尼、越南这轮不开放，别把客户往没开通的市场带。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>第一周做一份「四站素材包样例」（同一条视频四版字幕与封面），发给 10 个已开东南亚店的卖家换试单。</p></div>
+            </div>
+            <a class="opp-link" href="https://erp.91miaoshou.com/blog/article_6580.html" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+
+<button class="to-top" id="toTop" title="回到顶部">↑</button>
+<script>
+(function(){
+  var btn=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    btn.classList.toggle('show', window.scrollY>520);
+  });
+  btn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.openOpp=function(i){document.getElementById('opp-modal-'+i).classList.add('show')};
+  window.closeOpp=function(i){document.getElementById('opp-modal-'+i).classList.remove('show')};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){document.querySelectorAll('.modal.show').forEach(function(m){m.classList.remove('show')})}
+  });
+})();
+</script>
+</body>
+</html>
