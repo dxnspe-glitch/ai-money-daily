@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI HOT 日报 · 2026年12月9日 星期三</title>
+<style>
+:root{
+  --bg:#0c0e14; --bg2:#11141d; --card:#161a25; --card2:#1b2030;
+  --bd:#232a3a; --tx:#e7ecf5; --mut:#9aa6bd; --mut2:#6b768c;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:radial-gradient(1200px 600px at 80% -10%,#1a1f33 0%,var(--bg) 55%) fixed,var(--bg);
+  color:var(--tx); line-height:1.6; padding-bottom:80px;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* HERO */
+.hero{padding:54px 0 26px;text-align:center}
+.kicker{
+  display:inline-block;font-size:13px;letter-spacing:3px;color:var(--mut);
+  border:1px solid var(--bd);border-radius:999px;padding:5px 16px;margin-bottom:18px;
+  background:rgba(255,255,255,.02)
+}
+.hero h1{
+  font-size:clamp(34px,6vw,60px);font-weight:800;letter-spacing:-1px;line-height:1.1;
+  background:linear-gradient(92deg,#a78bfa 0%,#60a5fa 38%,#34d399 70%,#f472b6 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero .date{font-size:clamp(16px,2.4vw,22px);color:var(--tx);font-weight:600;margin-top:10px}
+.hero .sub{color:var(--mut);font-size:14px;margin-top:6px}
+.hero .meta{color:var(--mut2);font-size:13px;margin-top:4px}
+.hstats{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+.hstat{
+  background:linear-gradient(180deg,var(--card),var(--card2));
+  border:1px solid var(--bd);border-radius:16px;padding:16px 22px;min-width:148px;
+  display:flex;flex-direction:column;align-items:center;gap:2px;
+  border-top:3px solid var(--c);
+}
+.hstat-emoji{font-size:22px}
+.hstat-num{font-size:30px;font-weight:800;color:var(--c);line-height:1.1}
+.hstat-label{font-size:12.5px;color:var(--mut)}
+
+/* NAV */
+.nav{
+  position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);
+  background:rgba(12,14,20,.82);border-bottom:1px solid var(--bd);
+  margin-top:14px;
+}
+.nav-inner{display:flex;flex-wrap:wrap;gap:6px;padding:11px 20px;max-width:1180px;margin:0 auto}
+.nav-link{
+  display:inline-flex;align-items:center;gap:7px;font-size:13.5px;color:var(--mut);
+  padding:7px 13px;border:1px solid var(--bd);border-radius:999px;
+  transition:.18s;background:rgba(255,255,255,.02)
+}
+.nav-link:hover{color:var(--tx);border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
+.nav-link .dot{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.nav-link .cnt{font-size:11px;color:var(--mut2);background:rgba(255,255,255,.05);border-radius:999px;padding:1px 7px}
+
+/* SECTIONS */
+.section{padding:38px 0 6px;scroll-margin-top:64px}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.sec-emoji{font-size:26px}
+.sec-title{font-size:23px;font-weight:750}
+.sec-cnt{margin-left:auto;font-size:13px;color:var(--mut);
+  border:1px solid var(--bd);border-radius:999px;padding:3px 12px;background:rgba(255,255,255,.02)}
+.sec-title::after{content:"";display:block;height:3px;width:46px;margin-top:6px;border-radius:3px;background:var(--c)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.card{
+  background:linear-gradient(180deg,var(--card),var(--card2));
+  border:1px solid var(--bd);border-radius:16px;padding:18px 18px 16px;
+  display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden;
+  transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease
+}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--c);opacity:.85}
+.card:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 14px 34px -16px var(--c)}
+.card-top{display:flex;align-items:center;gap:10px}
+.badge{
+  font-size:14px;font-weight:800;color:var(--c);min-width:38px;height:30px;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:color-mix(in srgb,var(--c) 14%,transparent);
+  border:1px solid color-mix(in srgb,var(--c) 40%,transparent);border-radius:9px
+}
+.chip{
+  font-size:12px;color:var(--mut);background:rgba(255,255,255,.04);
+  border:1px solid var(--bd);border-radius:999px;padding:4px 11px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%
+}
+.card-title{font-size:16.5px;font-weight:700;line-height:1.42}
+.card-title a{transition:.15s}
+.card-title a:hover{color:var(--c)}
+.card-sum{font-size:14px;color:var(--mut);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  border-top:1px solid var(--bd);padding-top:11px;margin-top:2px}
+.time{font-size:12.5px;color:var(--mut2)}
+.orig{font-size:13px;font-weight:600;color:var(--c);
+  border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:9px;padding:5px 12px;
+  transition:.15s;white-space:nowrap}
+.orig:hover{background:var(--c);color:#0c0e14}
+.card.opp{background:linear-gradient(180deg,#1a1526,#211a2e)}
+.opp-btn{
+  font-size:13px;font-weight:600;color:#f59e0b;cursor:pointer;
+  background:color-mix(in srgb,#f59e0b 12%,transparent);
+  border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);border-radius:9px;
+  padding:6px 14px;transition:.15s;font-family:inherit
+}
+.opp-btn:hover{background:#f59e0b;color:#0c0e14}
+
+/* 商机详情模态框 */
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.show{display:flex}
+.modal-mask{position:absolute;inset:0;background:rgba(6,8,14,.72);backdrop-filter:blur(4px)}
+.modal-box{
+  position:relative;max-width:600px;width:100%;max-height:86vh;overflow:auto;
+  background:linear-gradient(180deg,#1b2030,#151927);
+  border:1px solid color-mix(in srgb,#f59e0b 40%,var(--bd));border-radius:18px;
+  padding:24px 26px;box-shadow:0 24px 60px -20px rgba(0,0,0,.6)
+}
+.modal-close{
+  position:absolute;top:14px;right:16px;width:34px;height:34px;border-radius:10px;
+  background:rgba(255,255,255,.06);border:1px solid var(--bd);color:var(--mut);
+  font-size:19px;line-height:1;cursor:pointer;transition:.15s
+}
+.modal-close:hover{color:var(--tx);border-color:var(--mut)}
+.modal-tag{display:inline-block;font-size:12px;color:#f59e0b;border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);
+  border-radius:999px;padding:3px 12px;background:color-mix(in srgb,#f59e0b 10%,transparent);margin-bottom:10px}
+.modal-title{font-size:21px;font-weight:750;line-height:1.35;margin-bottom:8px}
+.modal-signal{font-size:13.5px;color:var(--mut);background:rgba(255,255,255,.03);
+  border:1px solid var(--bd);border-radius:12px;padding:10px 14px;margin-bottom:16px}
+.modal-body{display:flex;flex-direction:column;gap:14px}
+.mrow{display:flex;flex-direction:column;gap:4px}
+.mk{font-size:12.5px;font-weight:600;color:#f59e0b;letter-spacing:.5px}
+.mrow p{font-size:14px;color:var(--tx);line-height:1.65;white-space:pre-line}
+.mrow.warn{border-left:3px solid #f87171;background:rgba(248,113,113,.06);
+  border-radius:0 10px 10px 0;padding:6px 14px 8px 12px;margin-left:2px}
+.mk.warn{color:#f87171}
+.opp-link{display:inline-block;margin-top:18px;font-size:13.5px;font-weight:600;color:#f59e0b;
+  border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);border-radius:9px;padding:7px 14px;transition:.15s}
+.opp-link:hover{background:#f59e0b;color:#0c0e14}
+
+/* FOOTER */
+.foot{margin-top:46px;padding:22px 0 8px;border-top:1px solid var(--bd);
+  color:var(--mut2);font-size:13px;text-align:center;line-height:1.9}
+.foot a{color:var(--mut)}
+.to-top{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:linear-gradient(135deg,#a78bfa,#60a5fa);color:#0c0e14;font-size:20px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 10px 26px -10px #60a5fa;opacity:0;pointer-events:none;transition:.25s;z-index:30
+}
+.to-top.show{opacity:1;pointer-events:auto}
+@media(max-width:560px){.hstat{min-width:44%}.hero{padding-top:38px}}
+</style>
+</head>
+<body>
+<header class="hero wrap">
+  <span class="kicker">AI · HOT · DAILY</span>
+  <h1>AI HOT 日报</h1>
+  <div class="date">2026年12月9日 星期三</div>
+  <div class="sub">今日 AI 圈精选 · 共 12 条</div>
+  <div class="meta">生成于 12月9日 08:00（北京时间） ｜ 收录区间 12月8日 08:00（北京时间） – 12月9日 08:00（北京时间）</div>
+  <div class="hstats"><div class="hstat" style="--c:#a78bfa"><span class="hstat-emoji">🧠</span><span class="hstat-num">2</span><span class="hstat-label">模型发布/更新</span></div><div class="hstat" style="--c:#34d399"><span class="hstat-emoji">📊</span><span class="hstat-num">3</span><span class="hstat-label">行业动态</span></div><div class="hstat" style="--c:#fbbf24"><span class="hstat-emoji">📄</span><span class="hstat-num">4</span><span class="hstat-label">论文研究</span></div><div class="hstat" style="--c:#f472b6"><span class="hstat-emoji">💡</span><span class="hstat-num">3</span><span class="hstat-label">技巧与观点</span></div><div class="hstat" style="--c:#f59e0b"><span class="hstat-emoji">💡</span><span class="hstat-num">3</span><span class="hstat-label">今日商机</span></div></div>
+</header>
+
+<nav class="nav"><div class="nav-inner"><a class="nav-link" href="#sec-models" style="--c:#a78bfa"><span class="dot"></span>模型发布/更新<span class="cnt">2</span></a><a class="nav-link" href="#sec-industry" style="--c:#34d399"><span class="dot"></span>行业动态<span class="cnt">3</span></a><a class="nav-link" href="#sec-papers" style="--c:#fbbf24"><span class="dot"></span>论文研究<span class="cnt">4</span></a><a class="nav-link" href="#sec-tips" style="--c:#f472b6"><span class="dot"></span>技巧与观点<span class="cnt">3</span></a><a class="nav-link" href="#sec-opportunities" style="--c:#f59e0b"><span class="dot"></span>今日商机<span class="cnt">3</span></a></div></nav>
+
+<main class="wrap">
+
+    <section id="sec-models" class="section" style="--c:#a78bfa">
+      <div class="sec-head">
+        <span class="sec-emoji">🧠</span>
+        <h2 class="sec-title">模型发布/更新</h2>
+        <span class="sec-cnt">2 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#a78bfa">
+          <div class="card-top">
+            <span class="badge">01</span>
+            <span class="chip" title="Google DeepMind：Blog（RSS）">Google DeepMind：Blog（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/" target="_blank" rel="noopener noreferrer">Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制</a>
+          </h3>
+          <p class="card-sum">Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月9日 星期三</span>
+            <a class="orig" href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#a78bfa">
+          <div class="card-top">
+            <span class="badge">02</span>
+            <span class="chip" title="Meta AI：Research Blog（网页）">Meta AI：Research Blog（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://research.meta.ai/blog/muse-ember-1-1" target="_blank" rel="noopener noreferrer">Meta 发布 Muse Ember 1.1，能力提升且每任务成本降至约一半</a>
+          </h3>
+          <p class="card-sum">Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse Ember 1.0 更强，每任…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月9日 星期三</span>
+            <a class="orig" href="https://research.meta.ai/blog/muse-ember-1-1" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-industry" class="section" style="--c:#34d399">
+      <div class="sec-head">
+        <span class="sec-emoji">📊</span>
+        <h2 class="sec-title">行业动态</h2>
+        <span class="sec-cnt">3 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">03</span>
+            <span class="chip" title="公众号：数字生命卡兹克">公众号：数字生命卡兹克</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw" target="_blank" rel="noopener noreferrer">AI与密码学危机始末：OpenAI与Anthropic联合声明确认发现底层数学弱点</a>
+          </h3>
+          <p class="card-sum">卡兹克用近万字梳理近期AI与密码学危机时间线。</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月9日 星期三</span>
+            <a class="orig" href="https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">04</span>
+            <span class="chip" title="The Verge：AI（RSS）">The Verge：AI（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright" target="_blank" rel="noopener noreferrer">纽约时报起诉 SpaceX 称 Grok 侵权使用其新闻内容</a>
+          </h3>
+          <p class="card-sum">纽约时报在旧金山联邦法院起诉马斯克的 SpaceX，指其未经授权使用时报文章训练和运行 AI 聊天机器人 Grok。诉…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月9日 星期三</span>
+            <a class="orig" href="https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">05</span>
+            <span class="chip" title="TechCrunch：AI（RSS）">TechCrunch：AI（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" target="_blank" rel="noopener noreferrer">Anthropic 禁止用 Claude 研究主流加密算法漏洞</a>
+          </h3>
+          <p class="card-sum">Anthropic 于周二宣布禁止用 Claude 研究广泛使用的加密标准漏洞，新护栏在 Mythos 5.2、Opu…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月9日 星期三</span>
+            <a class="orig" href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-papers" class="section" style="--c:#fbbf24">
+      <div class="sec-head">
+        <span class="sec-emoji">📄</span>
+        <h2 class="sec-title">论文研究</h2>
+        <span class="sec-cnt">4 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#fbbf24">
+          <div class="card-top">
+            <span class="badge">06</span>
+            <span class="chip" title="Anthropic：Research（发表成果 · 网页）">Anthropic：Research（发表成果 · 网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data" target="_blank" rel="noopener noreferrer">研究者用 Claude 在公开望远镜档案中发现新的矮行星候选体</a>
+          </h3>
+          <p class="card-sum">作者向 Claude Fable 5.2 提出寻找 Planet 9 的提示词，不到五小时，Claude 自行编写 s…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月9日 星期三</span>
+            <a class="orig" href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#fbbf24">
+          <div class="card-top">
+            <span class="badge">07</span>
+            <span class="chip" title="X：Rohan Paul (@rohanpaul_ai)">X：Rohan Paul (@rohanpaul_ai)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/rohanpaul_ai/status/2130142830475788675" target="_blank" rel="noopener noreferrer">Anthropic 数学家称借助 Claude 攻克 41 年未解的 abc 猜想</a>
+          </h3>
+          <p class="card-sum">引用数学家 @__alpoge__ 的帖子：其与一位暂匿名的同事在 grh 证明数日后，大量借助 Claude 得到 …</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月9日 星期三</span>
+            <a class="orig" href="https://x.com/rohanpaul_ai/status/2130142830475788675" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#fbbf24">
+          <div class="card-top">
+            <span class="badge">08</span>
+            <span class="chip" title="World Labs 官方博客">World Labs 官方博客</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://worldlabs.ai/blog/atlas-paper" target="_blank" rel="noopener noreferrer">World Labs 发布 Atlas 技术报告：用自回归视角合成统一 3D 重建与生成</a>
+          </h3>
+          <p class="card-sum">World Labs 发布 Atlas 技术报告，Atlas 是一个 14B 参数的自回归扩散模型，通过视角合成统一 …</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月9日 星期三</span>
+            <a class="orig" href="https://worldlabs.ai/blog/atlas-paper" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#fbbf24">
+          <div class="card-top">
+            <span class="badge">09</span>
+            <span class="chip" title="英国 AI Security Institute：Blog（网页）">英国 AI Security Institute：Blog（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener noreferrer">AISI 评测：Kimi K3.1 Pro 攻防能力接近 Claude Mythos 5</a>
+          </h3>
+          <p class="card-sum">英国 AI Security Institute 在三个新增网络靶场评测开源权重模型 Kimi K3.1 Pro，发现…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月9日 星期三</span>
+            <a class="orig" href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-tips" class="section" style="--c:#f472b6">
+      <div class="sec-head">
+        <span class="sec-emoji">💡</span>
+        <h2 class="sec-title">技巧与观点</h2>
+        <span class="sec-cnt">3 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#f472b6">
+          <div class="card-top">
+            <span class="badge">10</span>
+            <span class="chip" title="Microsoft AI：官方博客（RSS）">Microsoft AI：官方博客（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/" target="_blank" rel="noopener noreferrer">Mustafa Suleyman 呼吁政府以法律界定 AI 发展的安全前沿</a>
+          </h3>
+          <p class="card-sum">Microsoft AI 的 Mustafa Suleyman 发文称 2027 年政府需在法律中界定 AI 发展的安…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月9日 星期三</span>
+            <a class="orig" href="https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#f472b6">
+          <div class="card-top">
+            <span class="badge">11</span>
+            <span class="chip" title="Anthropic：Claude.dev 开发者博客（RSS）">Anthropic：Claude.dev 开发者博客（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://claude.dev/blog/our-prs-doubled-every-45-days/" target="_blank" rel="noopener noreferrer">Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上</a>
+          </h3>
+          <p class="card-sum">Anthropic 工程师 Mohamed Hegazy 介绍其合并 PR 数量 23 周增长超过 12 倍（周合并量…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月9日 星期三</span>
+            <a class="orig" href="https://claude.dev/blog/our-prs-doubled-every-45-days/" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#f472b6">
+          <div class="card-top">
+            <span class="badge">12</span>
+            <span class="chip" title="Anthropic：Claude.dev 开发者博客（RSS）">Anthropic：Claude.dev 开发者博客（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener noreferrer">Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令</a>
+          </h3>
+          <p class="card-sum">Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审、推…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月9日 星期三</span>
+            <a class="orig" href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+
+    <section id="sec-opportunities" class="section" style="--c:#f59e0b">
+      <div class="sec-head">
+        <span class="sec-emoji">💡</span>
+        <h2 class="sec-title">今日商机</h2>
+        <span class="sec-cnt">3 条</span>
+      </div>
+      <div class="grid">
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 01</span>
+            <span class="chip">国内·内容产品型</span>
+          </div>
+          <h3 class="card-title">视频号带货「内容等级」达标诊断与星级申报陪跑</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>12月8日视频号联合微信小店把「带货者内容等级」正式纳入带货星级激励体系（规则12月1日发布、12月8日生效）：须同时满足有效支付GMV、有效关注数与内容等级三项，才能评上星级并拿到专属标识、优先服务、专属招商与流量扶持。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(1)">查看分析</button>
+          </div>
+        </article>
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 02</span>
+            <span class="chip">国内·服务型</span>
+          </div>
+          <h3 class="card-title">一次性创业补贴的材料自检与代跑（湖南新政落地版）</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>12月8日湖南省人社厅、省财政厅《关于进一步做好一次性创业补贴工作的通知（试行）》公开：离校 2 年内高校毕业生、院校在校学生、就业困难人员、返乡入乡农民工四类人可申领，须省内首次创业且工商登记后正常运营满 1 年，补贴按 5000 元/家（就业困难、返乡农民工）与 10000 元/家（毕业生、在校生）两档起。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(2)">查看分析</button>
+          </div>
+        </article>
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 03</span>
+            <span class="chip">外贸·合规窗口期</span>
+          </div>
+          <h3 class="card-title">亚马逊「类目佣金回溯」自查与申诉材料整理</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>12月8日多家跨境媒体报出，亚马逊对费用分类异常的 ASIN 启动 AI 全生命周期回溯：先冻结账户资金，再扣回 2025 年 1 月以来的佣金差额后解冻，已有卖家出现负 20 万至 30 万美元余额；同期美国站与加拿大站自 12 月 3 日起开放 TIC 多家询价比价。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(3)">查看分析</button>
+          </div>
+        </article></div>
+    </section>
+</main>
+
+<footer class="foot wrap">
+  本日报共 <b style="color:var(--mut)">12</b> 条 ｜ 数据来源：公开资讯渠道自动化聚合，每条附原文出处<br>
+  生成于 12月9日 08:00（北京时间） ｜ 收录区间 12月8日 08:00（北京时间） – 12月9日 08:00（北京时间）
+</footer>
+
+
+        <div class="modal" id="opp-modal-1">
+          <div class="modal-mask" onclick="closeOpp(1)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(1)" title="关闭">×</button>
+            <div class="modal-tag">国内·内容产品型</div>
+            <h3 class="modal-title">视频号带货「内容等级」达标诊断与星级申报陪跑</h3>
+            <p class="modal-signal">信号依据：12月8日视频号联合微信小店把「带货者内容等级」正式纳入带货星级激励体系（规则12月1日发布、12月8日生效）：须同时满足有效支付GMV、有效关注数与内容等级三项，才能评上星级并拿到专属标识、优先服务、专属招商与流量扶持。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>已在视频号开播、有销量但星级上不去的带货主播与品牌自播团队（3–20 人），以及做视频号代运营的公司。触达渠道是视频号带货社群、微信小店服务商、同量级主播转介绍。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>过去拿流量看 GMV 和喊麦节奏，现在多了一道内容评分门槛，主播自己不知道卡在哪一档，多数代运营也只懂投流不懂规则。帮他把近 30 天直播切片与短视频按评分维度逐条对标，出一张「差在哪、改哪几场、怎么留证」的执行表，把「有销量没星级」变成「有星级拿扶持」。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>不需要开发能力：看得懂平台规则、会拆直播切片、会写执行清单，一个人一周能服务 3–5 个号；AI 用来批量转录口播、打标签、生成改稿建议，人力被放大三五倍。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低。首月现金支出估算 2000 元以内（转录与剪辑工具订阅、云盘存档），主要投入是读规则和看对标直播的时间。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>最大的坑是替客户承诺「照改必得星」——星级里 GMV 与有效关注数是硬指标，内容等级只是其中一项，话说满后面收不到钱还得罪人。另一个坑是绝不接「刷关注、刷 GMV」的活，这次规则正是把内容质量与真实经营挂钩，帮客户刷数据等于把他送进处罚名单。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>第一周挑 3 个正在开播的视频号，各出一份「内容等级对标表 + 三场直播改稿建议」，拿样板去谈月度陪跑。</p></div>
+            </div>
+            <a class="opp-link" href="https://baijiahao.baidu.com/s?id=1884017603577763277" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+        <div class="modal" id="opp-modal-2">
+          <div class="modal-mask" onclick="closeOpp(2)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(2)" title="关闭">×</button>
+            <div class="modal-tag">国内·服务型</div>
+            <h3 class="modal-title">一次性创业补贴的材料自检与代跑（湖南新政落地版）</h3>
+            <p class="modal-signal">信号依据：12月8日湖南省人社厅、省财政厅《关于进一步做好一次性创业补贴工作的通知（试行）》公开：离校 2 年内高校毕业生、院校在校学生、就业困难人员、返乡入乡农民工四类人可申领，须省内首次创业且工商登记后正常运营满 1 年，补贴按 5000 元/家（就业困难、返乡农民工）与 10000 元/家（毕业生、在校生）两档起。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>近两年毕业做自媒体、小店、工作室的年轻人，返乡做农产品直播的小团队，园区与街道里的初创个体户。触达渠道是本地创业社群、街道与园区窗口旁的口碑转介绍、高校创业社团。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>钱是现成的，卡点全在材料：申请表、营业执照、企业年度报告、法定代表人身份证明，任何一项对不上（年报没报、经营范围与实际不符、注册地不在省内）就被退回。帮人做一次材料自检、缺件补齐、按窗口口径代跑，收 300–800 元/单，比补贴本身低一个量级，客户容易点头。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>一两个人就能做，成本是一部手机加跑窗口的腿；AI 用来看政策原文、核对年报数据、生成材料清单。已经在做记账、工商代办的人顺手加一条产品线最合适。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低。几乎零现金投入（估算 500 元以内：打印、交通、资料归档），主要成本是摸清本地窗口口径的时间。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>两个坑必须写进合同：一是只做材料与流程，绝不代垫、代收补贴款，也不承诺「包过」——审核权在人社与财政，代办方决定不了结果；二是别替不符合条件的人包装材料（挂靠地址、虚构经营满一年），这属于骗补，客户与代办一起担责。另外各地标准不同，跨省照搬湖南口径会翻车，先核本省文件。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>第一周把这份通知拆成一页「四类人自查表 + 材料清单」，在本省人社官网核对一遍对应政策，再免费给 5 个刚毕业的创业者做自检。</p></div>
+            </div>
+            <a class="opp-link" href="https://www.hnyanling.gov.cn/c14905/20261208/i2549936.html" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+        <div class="modal" id="opp-modal-3">
+          <div class="modal-mask" onclick="closeOpp(3)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(3)" title="关闭">×</button>
+            <div class="modal-tag">外贸·合规窗口期</div>
+            <h3 class="modal-title">亚马逊「类目佣金回溯」自查与申诉材料整理</h3>
+            <p class="modal-signal">信号依据：12月8日多家跨境媒体报出，亚马逊对费用分类异常的 ASIN 启动 AI 全生命周期回溯：先冻结账户资金，再扣回 2025 年 1 月以来的佣金差额后解冻，已有卖家出现负 20 万至 30 万美元余额；同期美国站与加拿大站自 12 月 3 日起开放 TIC 多家询价比价。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>家居、玩具、运动、电子配件等类目的中小卖家（月销 5 万–50 万美元），尤其是历史上改过类目、在高低佣金类目间挂过单的店。触达渠道是跨境卖家群、深圳与义乌的跨境服务商、亚马逊代运营公司分包。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>平台这次不看当下类目，而是把几年里的图片版本、提交过的 Case、类目变更时间点串成时间线，连已删除的旧 ASIN 都复核，卖家根本不知道自己哪条链接被标记。需要有人把全部 ASIN 的前台展示类目与后台费用类目做一次对照，把有改类痕迹的链接单列、把图片与属性历史版本留证、写成申诉说明。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>两到三人能做：一人对数据、一人写申诉、一人对接客户，AI 用来批量比对后台导出表与截图。门槛如实说：不熟亚马逊后台与申诉逻辑的人接不了，没有跨境经验的读者优先看前两条国内机会。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>中。后台数据整理工具与云存档起步估算 3000–8000 元；只做纯人工核对、用现成表格的话可压到 1000 元以内。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>最硬的坑是「包过」和「内部渠道」——市面上宣称能把 15% 佣金降到 8% 的服务商多数是骗局，且这类操作正是本轮回溯的打击对象，沾上就是关联账号一起出问题。另一个坑是客户催你改主图改属性做「补救」，这时候改反而被认定为掩盖，必须先冻结编辑、把历史版本存好。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>第一周找 2 个有改类历史的熟客店，免费做一次「前台类目 vs 后台费用类目」全量对照，用差异清单证明价值再谈收费。</p></div>
+            </div>
+            <a class="opp-link" href="https://mp.weixin.qq.com/s?__biz=MzIxMzgyMzIwNg==&amp;mid=2247485506&amp;idx=1&amp;sn=6bf87c365a799612340ef9b34fd50fc6" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+
+<button class="to-top" id="toTop" title="回到顶部">↑</button>
+<script>
+(function(){
+  var btn=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    btn.classList.toggle('show', window.scrollY>520);
+  });
+  btn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.openOpp=function(i){document.getElementById('opp-modal-'+i).classList.add('show')};
+  window.closeOpp=function(i){document.getElementById('opp-modal-'+i).classList.remove('show')};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){document.querySelectorAll('.modal.show').forEach(function(m){m.classList.remove('show')})}
+  });
+})();
+</script>
+</body>
+</html>
