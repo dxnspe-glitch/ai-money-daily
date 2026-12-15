@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI HOT 日报 · 2026年12月15日 星期二</title>
+<style>
+:root{
+  --bg:#0c0e14; --bg2:#11141d; --card:#161a25; --card2:#1b2030;
+  --bd:#232a3a; --tx:#e7ecf5; --mut:#9aa6bd; --mut2:#6b768c;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:radial-gradient(1200px 600px at 80% -10%,#1a1f33 0%,var(--bg) 55%) fixed,var(--bg);
+  color:var(--tx); line-height:1.6; padding-bottom:80px;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* HERO */
+.hero{padding:54px 0 26px;text-align:center}
+.kicker{
+  display:inline-block;font-size:13px;letter-spacing:3px;color:var(--mut);
+  border:1px solid var(--bd);border-radius:999px;padding:5px 16px;margin-bottom:18px;
+  background:rgba(255,255,255,.02)
+}
+.hero h1{
+  font-size:clamp(34px,6vw,60px);font-weight:800;letter-spacing:-1px;line-height:1.1;
+  background:linear-gradient(92deg,#a78bfa 0%,#60a5fa 38%,#34d399 70%,#f472b6 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero .date{font-size:clamp(16px,2.4vw,22px);color:var(--tx);font-weight:600;margin-top:10px}
+.hero .sub{color:var(--mut);font-size:14px;margin-top:6px}
+.hero .meta{color:var(--mut2);font-size:13px;margin-top:4px}
+.hstats{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+.hstat{
+  background:linear-gradient(180deg,var(--card),var(--card2));
+  border:1px solid var(--bd);border-radius:16px;padding:16px 22px;min-width:148px;
+  display:flex;flex-direction:column;align-items:center;gap:2px;
+  border-top:3px solid var(--c);
+}
+.hstat-emoji{font-size:22px}
+.hstat-num{font-size:30px;font-weight:800;color:var(--c);line-height:1.1}
+.hstat-label{font-size:12.5px;color:var(--mut)}
+
+/* NAV */
+.nav{
+  position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);
+  background:rgba(12,14,20,.82);border-bottom:1px solid var(--bd);
+  margin-top:14px;
+}
+.nav-inner{display:flex;flex-wrap:wrap;gap:6px;padding:11px 20px;max-width:1180px;margin:0 auto}
+.nav-link{
+  display:inline-flex;align-items:center;gap:7px;font-size:13.5px;color:var(--mut);
+  padding:7px 13px;border:1px solid var(--bd);border-radius:999px;
+  transition:.18s;background:rgba(255,255,255,.02)
+}
+.nav-link:hover{color:var(--tx);border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
+.nav-link .dot{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.nav-link .cnt{font-size:11px;color:var(--mut2);background:rgba(255,255,255,.05);border-radius:999px;padding:1px 7px}
+
+/* SECTIONS */
+.section{padding:38px 0 6px;scroll-margin-top:64px}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.sec-emoji{font-size:26px}
+.sec-title{font-size:23px;font-weight:750}
+.sec-cnt{margin-left:auto;font-size:13px;color:var(--mut);
+  border:1px solid var(--bd);border-radius:999px;padding:3px 12px;background:rgba(255,255,255,.02)}
+.sec-title::after{content:"";display:block;height:3px;width:46px;margin-top:6px;border-radius:3px;background:var(--c)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.card{
+  background:linear-gradient(180deg,var(--card),var(--card2));
+  border:1px solid var(--bd);border-radius:16px;padding:18px 18px 16px;
+  display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden;
+  transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease
+}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--c);opacity:.85}
+.card:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 14px 34px -16px var(--c)}
+.card-top{display:flex;align-items:center;gap:10px}
+.badge{
+  font-size:14px;font-weight:800;color:var(--c);min-width:38px;height:30px;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:color-mix(in srgb,var(--c) 14%,transparent);
+  border:1px solid color-mix(in srgb,var(--c) 40%,transparent);border-radius:9px
+}
+.chip{
+  font-size:12px;color:var(--mut);background:rgba(255,255,255,.04);
+  border:1px solid var(--bd);border-radius:999px;padding:4px 11px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%
+}
+.card-title{font-size:16.5px;font-weight:700;line-height:1.42}
+.card-title a{transition:.15s}
+.card-title a:hover{color:var(--c)}
+.card-sum{font-size:14px;color:var(--mut);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  border-top:1px solid var(--bd);padding-top:11px;margin-top:2px}
+.time{font-size:12.5px;color:var(--mut2)}
+.orig{font-size:13px;font-weight:600;color:var(--c);
+  border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:9px;padding:5px 12px;
+  transition:.15s;white-space:nowrap}
+.orig:hover{background:var(--c);color:#0c0e14}
+.card.opp{background:linear-gradient(180deg,#1a1526,#211a2e)}
+.opp-btn{
+  font-size:13px;font-weight:600;color:#f59e0b;cursor:pointer;
+  background:color-mix(in srgb,#f59e0b 12%,transparent);
+  border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);border-radius:9px;
+  padding:6px 14px;transition:.15s;font-family:inherit
+}
+.opp-btn:hover{background:#f59e0b;color:#0c0e14}
+
+/* 商机详情模态框 */
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.show{display:flex}
+.modal-mask{position:absolute;inset:0;background:rgba(6,8,14,.72);backdrop-filter:blur(4px)}
+.modal-box{
+  position:relative;max-width:600px;width:100%;max-height:86vh;overflow:auto;
+  background:linear-gradient(180deg,#1b2030,#151927);
+  border:1px solid color-mix(in srgb,#f59e0b 40%,var(--bd));border-radius:18px;
+  padding:24px 26px;box-shadow:0 24px 60px -20px rgba(0,0,0,.6)
+}
+.modal-close{
+  position:absolute;top:14px;right:16px;width:34px;height:34px;border-radius:10px;
+  background:rgba(255,255,255,.06);border:1px solid var(--bd);color:var(--mut);
+  font-size:19px;line-height:1;cursor:pointer;transition:.15s
+}
+.modal-close:hover{color:var(--tx);border-color:var(--mut)}
+.modal-tag{display:inline-block;font-size:12px;color:#f59e0b;border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);
+  border-radius:999px;padding:3px 12px;background:color-mix(in srgb,#f59e0b 10%,transparent);margin-bottom:10px}
+.modal-title{font-size:21px;font-weight:750;line-height:1.35;margin-bottom:8px}
+.modal-signal{font-size:13.5px;color:var(--mut);background:rgba(255,255,255,.03);
+  border:1px solid var(--bd);border-radius:12px;padding:10px 14px;margin-bottom:16px}
+.modal-body{display:flex;flex-direction:column;gap:14px}
+.mrow{display:flex;flex-direction:column;gap:4px}
+.mk{font-size:12.5px;font-weight:600;color:#f59e0b;letter-spacing:.5px}
+.mrow p{font-size:14px;color:var(--tx);line-height:1.65;white-space:pre-line}
+.mrow.warn{border-left:3px solid #f87171;background:rgba(248,113,113,.06);
+  border-radius:0 10px 10px 0;padding:6px 14px 8px 12px;margin-left:2px}
+.mk.warn{color:#f87171}
+.opp-link{display:inline-block;margin-top:18px;font-size:13.5px;font-weight:600;color:#f59e0b;
+  border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);border-radius:9px;padding:7px 14px;transition:.15s}
+.opp-link:hover{background:#f59e0b;color:#0c0e14}
+
+/* FOOTER */
+.foot{margin-top:46px;padding:22px 0 8px;border-top:1px solid var(--bd);
+  color:var(--mut2);font-size:13px;text-align:center;line-height:1.9}
+.foot a{color:var(--mut)}
+.to-top{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:linear-gradient(135deg,#a78bfa,#60a5fa);color:#0c0e14;font-size:20px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 10px 26px -10px #60a5fa;opacity:0;pointer-events:none;transition:.25s;z-index:30
+}
+.to-top.show{opacity:1;pointer-events:auto}
+@media(max-width:560px){.hstat{min-width:44%}.hero{padding-top:38px}}
+</style>
+</head>
+<body>
+<header class="hero wrap">
+  <span class="kicker">AI · HOT · DAILY</span>
+  <h1>AI HOT 日报</h1>
+  <div class="date">2026年12月15日 星期二</div>
+  <div class="sub">今日 AI 圈精选 · 共 12 条</div>
+  <div class="meta">生成于 12月15日 08:00（北京时间） ｜ 收录区间 12月14日 08:00（北京时间） – 12月15日 08:00（北京时间）</div>
+  <div class="hstats"><div class="hstat" style="--c:#a78bfa"><span class="hstat-emoji">🧠</span><span class="hstat-num">2</span><span class="hstat-label">模型发布/更新</span></div><div class="hstat" style="--c:#60a5fa"><span class="hstat-emoji">🚀</span><span class="hstat-num">6</span><span class="hstat-label">产品发布/更新</span></div><div class="hstat" style="--c:#34d399"><span class="hstat-emoji">📊</span><span class="hstat-num">3</span><span class="hstat-label">行业动态</span></div><div class="hstat" style="--c:#f472b6"><span class="hstat-emoji">💡</span><span class="hstat-num">1</span><span class="hstat-label">技巧与观点</span></div><div class="hstat" style="--c:#f59e0b"><span class="hstat-emoji">💡</span><span class="hstat-num">3</span><span class="hstat-label">今日商机</span></div></div>
+</header>
+
+<nav class="nav"><div class="nav-inner"><a class="nav-link" href="#sec-models" style="--c:#a78bfa"><span class="dot"></span>模型发布/更新<span class="cnt">2</span></a><a class="nav-link" href="#sec-products" style="--c:#60a5fa"><span class="dot"></span>产品发布/更新<span class="cnt">6</span></a><a class="nav-link" href="#sec-industry" style="--c:#34d399"><span class="dot"></span>行业动态<span class="cnt">3</span></a><a class="nav-link" href="#sec-tips" style="--c:#f472b6"><span class="dot"></span>技巧与观点<span class="cnt">1</span></a><a class="nav-link" href="#sec-opportunities" style="--c:#f59e0b"><span class="dot"></span>今日商机<span class="cnt">3</span></a></div></nav>
+
+<main class="wrap">
+
+    <section id="sec-models" class="section" style="--c:#a78bfa">
+      <div class="sec-head">
+        <span class="sec-emoji">🧠</span>
+        <h2 class="sec-title">模型发布/更新</h2>
+        <span class="sec-cnt">2 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#a78bfa">
+          <div class="card-top">
+            <span class="badge">01</span>
+            <span class="chip" title="DeepSeek：API 更新日志">DeepSeek：API 更新日志</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新" target="_blank" rel="noopener noreferrer">DeepSeek-V4.1-Flash-1214 发布，强化 Computer Use 与并行工具调用</a>
+          </h3>
+          <p class="card-sum">DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、APP 与 API 已同步更新，AP…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月15日 星期二</span>
+            <a class="orig" href="https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#a78bfa">
+          <div class="card-top">
+            <span class="badge">02</span>
+            <span class="chip" title="X：可灵 Kling AI (@Kling_ai)">X：可灵 Kling AI (@Kling_ai)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/Kling_ai/status/2132491106470564172" target="_blank" rel="noopener noreferrer">可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频</a>
+          </h3>
+          <p class="card-sum">可灵（Kling）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月15日 星期二</span>
+            <a class="orig" href="https://x.com/Kling_ai/status/2132491106470564172" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-products" class="section" style="--c:#60a5fa">
+      <div class="sec-head">
+        <span class="sec-emoji">🚀</span>
+        <h2 class="sec-title">产品发布/更新</h2>
+        <span class="sec-cnt">6 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#60a5fa">
+          <div class="card-top">
+            <span class="badge">03</span>
+            <span class="chip" title="OpenAI 官网动态">OpenAI 官网动态</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener noreferrer">OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面</a>
+          </h3>
+          <p class="card-sum">OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月15日 星期二</span>
+            <a class="orig" href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#60a5fa">
+          <div class="card-top">
+            <span class="badge">04</span>
+            <span class="chip" title="X：Gemini (@GeminiApp)">X：Gemini (@GeminiApp)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/GeminiApp/status/2132522045238051174" target="_blank" rel="noopener noreferrer">Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新</a>
+          </h3>
+          <p class="card-sum">Google Gemini 宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月15日 星期二</span>
+            <a class="orig" href="https://x.com/GeminiApp/status/2132522045238051174" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#60a5fa">
+          <div class="card-top">
+            <span class="badge">05</span>
+            <span class="chip" title="X：ChatGPT (@ChatGPT)">X：ChatGPT (@ChatGPT)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/ChatGPT/status/2132537083780825269" target="_blank" rel="noopener noreferrer">ChatGPT 合并 Chat 与 Work 为统一体验，Instant 支持自动启用更高推理</a>
+          </h3>
+          <p class="card-sum">ChatGPT 官方宣布 Chat 与 Work 合并为一个简化体验，用户可在同一对话中从快速提问到建站、做幻灯片或完…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月15日 星期二</span>
+            <a class="orig" href="https://x.com/ChatGPT/status/2132537083780825269" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#60a5fa">
+          <div class="card-top">
+            <span class="badge">06</span>
+            <span class="chip" title="X：Google (@Google)">X：Google (@Google)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/Google/status/2132523568323870951" target="_blank" rel="noopener noreferrer">Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言</a>
+          </h3>
+          <p class="card-sum">Google 宣布在 Android 和 iOS 的 Gemini Live 中推出新的智能体能力，面向 70+ 语言…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月15日 星期二</span>
+            <a class="orig" href="https://x.com/Google/status/2132523568323870951" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#60a5fa">
+          <div class="card-top">
+            <span class="badge">07</span>
+            <span class="chip" title="Claude：Blog（网页）">Claude：Blog（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://claude.com/blog/make-widgets" target="_blank" rel="noopener noreferrer">Claude 推出手机主屏小组件功能，可用自然语言自建桌面组件</a>
+          </h3>
+          <p class="card-sum">Claude 推出 beta 版主屏小组件功能，用户用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月15日 星期二</span>
+            <a class="orig" href="https://claude.com/blog/make-widgets" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#60a5fa">
+          <div class="card-top">
+            <span class="badge">08</span>
+            <span class="chip" title="X：Logan Kilpatrick (@OfficialLoganK)">X：Logan Kilpatrick (@OfficialLoganK)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/OfficialLoganK/status/2132529795909259707" target="_blank" rel="noopener noreferrer">Gemini 应用上线 Agent 优先的新体验</a>
+          </h3>
+          <p class="card-sum">Logan Kilpatrick 宣布 Gemini 应用上线全新的 Agent 优先体验。新体验支持在单一连续会话线…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月15日 星期二</span>
+            <a class="orig" href="https://x.com/OfficialLoganK/status/2132529795909259707" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-industry" class="section" style="--c:#34d399">
+      <div class="sec-head">
+        <span class="sec-emoji">📊</span>
+        <h2 class="sec-title">行业动态</h2>
+        <span class="sec-cnt">3 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">09</span>
+            <span class="chip" title="404 Media（RSS）">404 Media（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/" target="_blank" rel="noopener noreferrer">解封文件披露 Meta 曾计划购买并销毁数百万本书用于 AI 训练</a>
+          </h3>
+          <p class="card-sum">newly unsealed 法庭文件显示，Meta 在 Anthropic 版权案判决认定盗版书籍训练可能违法、但购…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月15日 星期二</span>
+            <a class="orig" href="https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">10</span>
+            <span class="chip" title="IT之家·人工智能">IT之家·人工智能</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.ithome.com/1/041/828.htm" target="_blank" rel="noopener noreferrer">微软 IIS 漏洞曝出后美国约 80 个政府机构遭 AI 黑客攻击</a>
+          </h3>
+          <p class="card-sum">路透社报道称，黑客利用微软 IIS 软件近期曝光的漏洞并借助 AI 工具，攻击了 NASA、能源部、专利商标局等约 8…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月15日 星期二</span>
+            <a class="orig" href="https://www.ithome.com/1/041/828.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">11</span>
+            <span class="chip" title="X：Rohan Paul (@rohanpaul_ai)">X：Rohan Paul (@rohanpaul_ai)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/rohanpaul_ai/status/2132268402618343702" target="_blank" rel="noopener noreferrer">Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU</a>
+          </h3>
+          <p class="card-sum">Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 A…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月15日 星期二</span>
+            <a class="orig" href="https://x.com/rohanpaul_ai/status/2132268402618343702" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-tips" class="section" style="--c:#f472b6">
+      <div class="sec-head">
+        <span class="sec-emoji">💡</span>
+        <h2 class="sec-title">技巧与观点</h2>
+        <span class="sec-cnt">1 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#f472b6">
+          <div class="card-top">
+            <span class="badge">12</span>
+            <span class="chip" title="Apple：Newsroom（RSS）">Apple：Newsroom（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/" target="_blank" rel="noopener noreferrer">Apple 27.3 软件更新带来 Siri AI 10 项实用技巧，新增四种语言支持</a>
+          </h3>
+          <p class="card-sum">Apple 发布 27.3 软件更新，Siri AI 新增邮件批量整理（单次最多 1000 封）、照片整理、日历冲突改…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月15日 星期二</span>
+            <a class="orig" href="https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+
+    <section id="sec-opportunities" class="section" style="--c:#f59e0b">
+      <div class="sec-head">
+        <span class="sec-emoji">💡</span>
+        <h2 class="sec-title">今日商机</h2>
+        <span class="sec-cnt">3 条</span>
+      </div>
+      <div class="grid">
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 01</span>
+            <span class="chip">国内·平台功能窗口期</span>
+          </div>
+          <h3 class="card-title">抖音上门安装「拆旧＋取旧」增值服务包与同城内容代运营</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>12 月 14 日抖音电商修订《上门安装服务协议》，新增拆旧、取旧两项增值服务，支持「安装」「安装+拆旧」「安装+拆旧+取旧」三种组合，收费主体随安装费模式走（商家收或服务商直收），破坏性拆旧须先告知并取得用户同意（亿邦动力 12/14）。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(1)">查看分析</button>
+          </div>
+        </article>
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 02</span>
+            <span class="chip">国内·服务型</span>
+          </div>
+          <h3 class="card-title">普通摄像头「扫脸测状态」门店体验包：活动执行＋短视频内容</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>12 月 14 日微面科技完成超亿元天使轮（蚂蚁集团、英诺天使领投，顺为超额跟投），其 FacePhys 模型用普通摄像头最快 3–5 秒测出心率、呼吸率、HRV 与情绪状态，CNAS 报告心率平均误差 1.10bpm，已与小米合作预计覆盖数百万台摄像头设备（36氪 12/14）。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(2)">查看分析</button>
+          </div>
+        </article>
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 03</span>
+            <span class="chip">外贸·成本窗口期</span>
+          </div>
+          <h3 class="card-title">TikTok Shop 欧洲海外仓库龄降费：卖家库龄重排与到手价重算</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>12 月 15 日起 TikTok Shop 下调 FBT 欧洲海外仓 60–270 天库龄商品的仓储费，降幅最高 43%，60 天免租期不变；同时英国站跨境直邮 4PL 标准配送的买家运费自 12 月 10 日起由 2 英镑上调至 3.99 英镑（12/15 每日跨境电商快讯）。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(3)">查看分析</button>
+          </div>
+        </article></div>
+    </section>
+</main>
+
+<footer class="foot wrap">
+  本日报共 <b style="color:var(--mut)">12</b> 条 ｜ 数据来源：公开资讯渠道自动化聚合，每条附原文出处<br>
+  生成于 12月15日 08:00（北京时间） ｜ 收录区间 12月14日 08:00（北京时间） – 12月15日 08:00（北京时间）
+</footer>
+
+
+        <div class="modal" id="opp-modal-1">
+          <div class="modal-mask" onclick="closeOpp(1)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(1)" title="关闭">×</button>
+            <div class="modal-tag">国内·平台功能窗口期</div>
+            <h3 class="modal-title">抖音上门安装「拆旧＋取旧」增值服务包与同城内容代运营</h3>
+            <p class="modal-signal">信号依据：12 月 14 日抖音电商修订《上门安装服务协议》，新增拆旧、取旧两项增值服务，支持「安装」「安装+拆旧」「安装+拆旧+取旧」三种组合，收费主体随安装费模式走（商家收或服务商直收），破坏性拆旧须先告知并取得用户同意（亿邦动力 12/14）。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>在抖音卖空调、油烟机、热水器、洗衣机、电视等需上门安装品类的商家，以及接抖店服务市场订单的本地安装服务商。触达渠道是抖店商家群、本地家电卖场与安装师傅微信群、同城短视频。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>以前只能卖「安装」，现在旧机拆除和代扔可以单独定价，还能做成下单理由——送新机的同时把旧机拉走。付费点：帮商家配齐三档服务组合、价格模板、票据与破坏性拆旧告知话术，再拍「拆旧前后对比」同城短视频拉转化。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>会谈商家、会拍剪视频就能起步，协议条款和服务模板可以让 AI 拆成清单；2-3 人一边对接 10 家本地服务商、一边出同城内容，按店铺月费加单条视频结算。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低（估算 2000 元以内）：手机拍摄、协议与话术模板整理，主要投入是跑本地商家和安装服务商的时间，不需要仓储与资质。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>两个坑：一是破坏性拆旧没留事先告知与同意的记录，出纠纷时商家与服务商互相推责；二是活动写「免费拆旧」却让服务商垫付，收费主体和开票关系一乱就结不了账。别替服务商承诺旧物回收价，旧物处置要符合环保要求，私自转卖旧机可能踩回收经营许可。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>第一周联系 3 家本地家电安装服务商拿到收费模板，做一份三档组合报价表和一条拆旧对比样片，免费给 2 家抖店商家试用。</p></div>
+            </div>
+            <a class="opp-link" href="https://m.ebrun.com/728537.html" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+        <div class="modal" id="opp-modal-2">
+          <div class="modal-mask" onclick="closeOpp(2)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(2)" title="关闭">×</button>
+            <div class="modal-tag">国内·服务型</div>
+            <h3 class="modal-title">普通摄像头「扫脸测状态」门店体验包：活动执行＋短视频内容</h3>
+            <p class="modal-signal">信号依据：12 月 14 日微面科技完成超亿元天使轮（蚂蚁集团、英诺天使领投，顺为超额跟投），其 FacePhys 模型用普通摄像头最快 3–5 秒测出心率、呼吸率、HRV 与情绪状态，CNAS 报告心率平均误差 1.10bpm，已与小米合作预计覆盖数百万台摄像头设备（36氪 12/14）。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>瑜伽普拉提馆、健身房、月子中心、养老驿站、企业健康角，以及做健康科普的博主。触达渠道是本地门店老板群、连锁品牌市场部、小红书与视频号私信。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>这些门店缺的是「今天就来一趟」的理由和能拍的内容。把 3 秒测心率做成到店体验环节（测完给一张状态卡），再剪成短视频和会员打卡素材，比空讲养生更能留客；付费点是活动执行费加月度内容代运营。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>不需要医疗背景，核心是活动流程设计和门店内容；2-3 人可同时跑 5-8 家门店，用 AI 生成状态解读文案与拍摄脚本。前提是拿到厂商接口或试用设备，没授权就只能做外围内容。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>中（估算 5000-15000 元）：平板/补光灯/展架约 3000 元，设备或接口合作费用视厂商而定（估算，未公开），另加门店试用期人力。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>最硬的坑是医疗宣称——CNAS 检测报告不等于医疗器械注册证，绝不能说「体检」「诊断」「替代心电图」，文案要写「健康参考、非医疗诊断」；其次人脸与心率属敏感个人信息，门店须单独告知并取得同意，别把视频存在自己手机里。厂商接口是否对外开放尚未公开，别先收客户钱再去找授权。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>第一周找 1 家本地瑜伽馆或养老驿站免费做一场 20 人的体验活动，全程留存告知同意书，并把过程剪成 3 条短视频。</p></div>
+            </div>
+            <a class="opp-link" href="https://36kr.com/p/4111461511071235" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+        <div class="modal" id="opp-modal-3">
+          <div class="modal-mask" onclick="closeOpp(3)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(3)" title="关闭">×</button>
+            <div class="modal-tag">外贸·成本窗口期</div>
+            <h3 class="modal-title">TikTok Shop 欧洲海外仓库龄降费：卖家库龄重排与到手价重算</h3>
+            <p class="modal-signal">信号依据：12 月 15 日起 TikTok Shop 下调 FBT 欧洲海外仓 60–270 天库龄商品的仓储费，降幅最高 43%，60 天免租期不变；同时英国站跨境直邮 4PL 标准配送的买家运费自 12 月 10 日起由 2 英镑上调至 3.99 英镑（12/15 每日跨境电商快讯）。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>在 TikTok Shop 英区/欧洲站做 FBT 海外仓、库存压在 2-9 个月的中小卖家，以及低客单直邮卖家。触达渠道是跨境卖家社群、TikTok 卖家培训群、海外仓与货代服务商的朋友圈。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>中间库龄段一夜之间从「越放越贵」变成成本洼地，同时低客单直邮 10 英镑商品到手价约从 12 英镑升到 13.99 英镑。付费点：按 SKU 拉库龄表，重排哪些留仓、哪些清货、哪些转直邮或改组合装，把省下和涨上的账算到每一件上。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>会看后台报表、会用表格和 AI 就能做，不需要囤货和资质；2-3 人一周能接 5-8 个店的诊断，按店铺月费加提成收费，卖家群里口碑传得快。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低（估算 1000-3000 元）：先用自己或朋友的店铺后台导库龄与配送数据练手，测算模板可复用，主要成本是时间。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>三个坑：降幅是欧洲价卡口径、美区档位不同，别拿欧洲结论套美区；计费重取实重与体积重较高者（体积重按英寸长宽高除以 166），抛货省下的仓储费可能抵不过尾程费；降费是平台把库存往本地仓引的手段，别为吃降费把滞销货压进 FBT，最后被长期库龄或移除费吃回去。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>第一周在卖家社群征集 3 家店免费做库龄表诊断，出一份「留仓/清货/改直邮」三色清单和一页到手价对比表。</p></div>
+            </div>
+            <a class="opp-link" href="https://www.amz123.com/zb" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+
+<button class="to-top" id="toTop" title="回到顶部">↑</button>
+<script>
+(function(){
+  var btn=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    btn.classList.toggle('show', window.scrollY>520);
+  });
+  btn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.openOpp=function(i){document.getElementById('opp-modal-'+i).classList.add('show')};
+  window.closeOpp=function(i){document.getElementById('opp-modal-'+i).classList.remove('show')};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){document.querySelectorAll('.modal.show').forEach(function(m){m.classList.remove('show')})}
+  });
+})();
+</script>
+</body>
+</html>
