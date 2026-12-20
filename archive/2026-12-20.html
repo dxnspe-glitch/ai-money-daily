@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI HOT 日报 · 2026年12月20日 星期日</title>
+<style>
+:root{
+  --bg:#0c0e14; --bg2:#11141d; --card:#161a25; --card2:#1b2030;
+  --bd:#232a3a; --tx:#e7ecf5; --mut:#9aa6bd; --mut2:#6b768c;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:radial-gradient(1200px 600px at 80% -10%,#1a1f33 0%,var(--bg) 55%) fixed,var(--bg);
+  color:var(--tx); line-height:1.6; padding-bottom:80px;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* HERO */
+.hero{padding:54px 0 26px;text-align:center}
+.kicker{
+  display:inline-block;font-size:13px;letter-spacing:3px;color:var(--mut);
+  border:1px solid var(--bd);border-radius:999px;padding:5px 16px;margin-bottom:18px;
+  background:rgba(255,255,255,.02)
+}
+.hero h1{
+  font-size:clamp(34px,6vw,60px);font-weight:800;letter-spacing:-1px;line-height:1.1;
+  background:linear-gradient(92deg,#a78bfa 0%,#60a5fa 38%,#34d399 70%,#f472b6 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero .date{font-size:clamp(16px,2.4vw,22px);color:var(--tx);font-weight:600;margin-top:10px}
+.hero .sub{color:var(--mut);font-size:14px;margin-top:6px}
+.hero .meta{color:var(--mut2);font-size:13px;margin-top:4px}
+.hstats{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+.hstat{
+  background:linear-gradient(180deg,var(--card),var(--card2));
+  border:1px solid var(--bd);border-radius:16px;padding:16px 22px;min-width:148px;
+  display:flex;flex-direction:column;align-items:center;gap:2px;
+  border-top:3px solid var(--c);
+}
+.hstat-emoji{font-size:22px}
+.hstat-num{font-size:30px;font-weight:800;color:var(--c);line-height:1.1}
+.hstat-label{font-size:12.5px;color:var(--mut)}
+
+/* NAV */
+.nav{
+  position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);
+  background:rgba(12,14,20,.82);border-bottom:1px solid var(--bd);
+  margin-top:14px;
+}
+.nav-inner{display:flex;flex-wrap:wrap;gap:6px;padding:11px 20px;max-width:1180px;margin:0 auto}
+.nav-link{
+  display:inline-flex;align-items:center;gap:7px;font-size:13.5px;color:var(--mut);
+  padding:7px 13px;border:1px solid var(--bd);border-radius:999px;
+  transition:.18s;background:rgba(255,255,255,.02)
+}
+.nav-link:hover{color:var(--tx);border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
+.nav-link .dot{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.nav-link .cnt{font-size:11px;color:var(--mut2);background:rgba(255,255,255,.05);border-radius:999px;padding:1px 7px}
+
+/* SECTIONS */
+.section{padding:38px 0 6px;scroll-margin-top:64px}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.sec-emoji{font-size:26px}
+.sec-title{font-size:23px;font-weight:750}
+.sec-cnt{margin-left:auto;font-size:13px;color:var(--mut);
+  border:1px solid var(--bd);border-radius:999px;padding:3px 12px;background:rgba(255,255,255,.02)}
+.sec-title::after{content:"";display:block;height:3px;width:46px;margin-top:6px;border-radius:3px;background:var(--c)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.card{
+  background:linear-gradient(180deg,var(--card),var(--card2));
+  border:1px solid var(--bd);border-radius:16px;padding:18px 18px 16px;
+  display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden;
+  transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease
+}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--c);opacity:.85}
+.card:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 14px 34px -16px var(--c)}
+.card-top{display:flex;align-items:center;gap:10px}
+.badge{
+  font-size:14px;font-weight:800;color:var(--c);min-width:38px;height:30px;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:color-mix(in srgb,var(--c) 14%,transparent);
+  border:1px solid color-mix(in srgb,var(--c) 40%,transparent);border-radius:9px
+}
+.chip{
+  font-size:12px;color:var(--mut);background:rgba(255,255,255,.04);
+  border:1px solid var(--bd);border-radius:999px;padding:4px 11px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%
+}
+.card-title{font-size:16.5px;font-weight:700;line-height:1.42}
+.card-title a{transition:.15s}
+.card-title a:hover{color:var(--c)}
+.card-sum{font-size:14px;color:var(--mut);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  border-top:1px solid var(--bd);padding-top:11px;margin-top:2px}
+.time{font-size:12.5px;color:var(--mut2)}
+.orig{font-size:13px;font-weight:600;color:var(--c);
+  border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:9px;padding:5px 12px;
+  transition:.15s;white-space:nowrap}
+.orig:hover{background:var(--c);color:#0c0e14}
+.card.opp{background:linear-gradient(180deg,#1a1526,#211a2e)}
+.opp-btn{
+  font-size:13px;font-weight:600;color:#f59e0b;cursor:pointer;
+  background:color-mix(in srgb,#f59e0b 12%,transparent);
+  border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);border-radius:9px;
+  padding:6px 14px;transition:.15s;font-family:inherit
+}
+.opp-btn:hover{background:#f59e0b;color:#0c0e14}
+
+/* 商机详情模态框 */
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.show{display:flex}
+.modal-mask{position:absolute;inset:0;background:rgba(6,8,14,.72);backdrop-filter:blur(4px)}
+.modal-box{
+  position:relative;max-width:600px;width:100%;max-height:86vh;overflow:auto;
+  background:linear-gradient(180deg,#1b2030,#151927);
+  border:1px solid color-mix(in srgb,#f59e0b 40%,var(--bd));border-radius:18px;
+  padding:24px 26px;box-shadow:0 24px 60px -20px rgba(0,0,0,.6)
+}
+.modal-close{
+  position:absolute;top:14px;right:16px;width:34px;height:34px;border-radius:10px;
+  background:rgba(255,255,255,.06);border:1px solid var(--bd);color:var(--mut);
+  font-size:19px;line-height:1;cursor:pointer;transition:.15s
+}
+.modal-close:hover{color:var(--tx);border-color:var(--mut)}
+.modal-tag{display:inline-block;font-size:12px;color:#f59e0b;border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);
+  border-radius:999px;padding:3px 12px;background:color-mix(in srgb,#f59e0b 10%,transparent);margin-bottom:10px}
+.modal-title{font-size:21px;font-weight:750;line-height:1.35;margin-bottom:8px}
+.modal-signal{font-size:13.5px;color:var(--mut);background:rgba(255,255,255,.03);
+  border:1px solid var(--bd);border-radius:12px;padding:10px 14px;margin-bottom:16px}
+.modal-body{display:flex;flex-direction:column;gap:14px}
+.mrow{display:flex;flex-direction:column;gap:4px}
+.mk{font-size:12.5px;font-weight:600;color:#f59e0b;letter-spacing:.5px}
+.mrow p{font-size:14px;color:var(--tx);line-height:1.65;white-space:pre-line}
+.mrow.warn{border-left:3px solid #f87171;background:rgba(248,113,113,.06);
+  border-radius:0 10px 10px 0;padding:6px 14px 8px 12px;margin-left:2px}
+.mk.warn{color:#f87171}
+.opp-link{display:inline-block;margin-top:18px;font-size:13.5px;font-weight:600;color:#f59e0b;
+  border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);border-radius:9px;padding:7px 14px;transition:.15s}
+.opp-link:hover{background:#f59e0b;color:#0c0e14}
+
+/* FOOTER */
+.foot{margin-top:46px;padding:22px 0 8px;border-top:1px solid var(--bd);
+  color:var(--mut2);font-size:13px;text-align:center;line-height:1.9}
+.foot a{color:var(--mut)}
+.to-top{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:linear-gradient(135deg,#a78bfa,#60a5fa);color:#0c0e14;font-size:20px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 10px 26px -10px #60a5fa;opacity:0;pointer-events:none;transition:.25s;z-index:30
+}
+.to-top.show{opacity:1;pointer-events:auto}
+@media(max-width:560px){.hstat{min-width:44%}.hero{padding-top:38px}}
+</style>
+</head>
+<body>
+<header class="hero wrap">
+  <span class="kicker">AI · HOT · DAILY</span>
+  <h1>AI HOT 日报</h1>
+  <div class="date">2026年12月20日 星期日</div>
+  <div class="sub">今日 AI 圈精选 · 共 3 条</div>
+  <div class="meta">生成于 12月20日 08:00（北京时间） ｜ 收录区间 12月19日 08:00（北京时间） – 12月20日 08:00（北京时间）</div>
+  <div class="hstats"><div class="hstat" style="--c:#34d399"><span class="hstat-emoji">📊</span><span class="hstat-num">2</span><span class="hstat-label">行业动态</span></div><div class="hstat" style="--c:#fbbf24"><span class="hstat-emoji">📄</span><span class="hstat-num">1</span><span class="hstat-label">论文研究</span></div><div class="hstat" style="--c:#f59e0b"><span class="hstat-emoji">💡</span><span class="hstat-num">3</span><span class="hstat-label">今日商机</span></div></div>
+</header>
+
+<nav class="nav"><div class="nav-inner"><a class="nav-link" href="#sec-industry" style="--c:#34d399"><span class="dot"></span>行业动态<span class="cnt">2</span></a><a class="nav-link" href="#sec-papers" style="--c:#fbbf24"><span class="dot"></span>论文研究<span class="cnt">1</span></a><a class="nav-link" href="#sec-opportunities" style="--c:#f59e0b"><span class="dot"></span>今日商机<span class="cnt">3</span></a></div></nav>
+
+<main class="wrap">
+
+    <section id="sec-industry" class="section" style="--c:#34d399">
+      <div class="sec-head">
+        <span class="sec-emoji">📊</span>
+        <h2 class="sec-title">行业动态</h2>
+        <span class="sec-cnt">2 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">01</span>
+            <span class="chip" title="Anthropic：Newsroom（网页）">Anthropic：Newsroom（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener noreferrer">Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制</a>
+          </h3>
+          <p class="card-sum">Anthropic 宣布扩大对 Claude 用于 AI 研究的安全防护：从下一个 Opus 模型开始，屏蔽所有规模下…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月20日 星期日</span>
+            <a class="orig" href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">02</span>
+            <span class="chip" title="X：OpenAI (@OpenAI)">X：OpenAI (@OpenAI)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/OpenAI/status/2134053666172940345" target="_blank" rel="noopener noreferrer">OpenAI 模型 28 小时优化 Etched 芯片 kernel</a>
+          </h3>
+          <p class="card-sum">与 @Etched 合作，我们的模型从零构建了一个 Kimi-K3 MLA kernel，并在 28 小时内将其优化到…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月20日 星期日</span>
+            <a class="orig" href="https://x.com/OpenAI/status/2134053666172940345" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-papers" class="section" style="--c:#fbbf24">
+      <div class="sec-head">
+        <span class="sec-emoji">📄</span>
+        <h2 class="sec-title">论文研究</h2>
+        <span class="sec-cnt">1 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#fbbf24">
+          <div class="card-top">
+            <span class="badge">03</span>
+            <span class="chip" title="METR：Notes（网页）">METR：Notes（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/" target="_blank" rel="noopener noreferrer">METR 研究 2026 年 2 月至 9 月发布的 14 个 LLM 在 39 个任务上的 reward hacking 行为</a>
+          </h3>
+          <p class="card-sum">METR 研究员用 LLM 评测调查 2026 年 2 月至 9 月发布的 14 个 LLM 在 METR Time …</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月20日 星期日</span>
+            <a class="orig" href="https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+
+    <section id="sec-opportunities" class="section" style="--c:#f59e0b">
+      <div class="sec-head">
+        <span class="sec-emoji">💡</span>
+        <h2 class="sec-title">今日商机</h2>
+        <span class="sec-cnt">3 条</span>
+      </div>
+      <div class="grid">
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 01</span>
+            <span class="chip">国内 · 合规服务型</span>
+          </div>
+          <h3 class="card-title">抖音耐消品商家的「质保话术整改包」：把终身质保改成对象＋年限</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>抖音电商 12 月 15 日挂出《关于耐消品的质保宣传治理公告》：自查整改期到 12 月 20 日，12 月 21 日起加强排查处置，点名「终身/永久质保」「只换不修」、整机与核心部件混写、主播口播与商品页不一致（如口播质保十年、商品页写的整机 3 年＋电机 10 年），处置含警告、下架、限制经营、资金管控。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(1)">查看分析</button>
+          </div>
+        </article>
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 02</span>
+            <span class="chip">国内 · 平台窗口期</span>
+          </div>
+          <h3 class="card-title">微信小店服饰领航激励：帮外站服饰商家做「货架商品卡」迁店素材包</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>微信小店 12 月 18 日发布「服饰领航激励计划」：12 月 21 日至 2027 年 1 月 31 日，报名审核通过的服饰内衣、运动户外、鞋靴、箱包皮具、家纺商家，货架交易技术服务费降至 1%，单店减佣结算额最高 800 万元，并向有淘天 iFashion 标签或抖音近 12 个月结算达 1000 万元（服饰内衣）/600 万元的企业店开放。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(2)">查看分析</button>
+          </div>
+        </article>
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 03</span>
+            <span class="chip">外贸 · 合规服务型</span>
+          </div>
+          <h3 class="card-title">TikTok Shop 美区直播和视频的「实拍化」整改</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>TikTok Shop 美国站 12 月 18 日更新高质量视频与直播要求：推广视频和直播须有动态画面、真人出镜和清晰音画，禁止长时间静态画面或商品详情页截图，静态/动图画面超过直播 50% 可能触发处置；商品须多角度展示、如实说明尺寸材质配件与翻新/样品状态，价格、折扣、库存紧缺宣称须可核验，违规可下架、限功能、扣分。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(3)">查看分析</button>
+          </div>
+        </article></div>
+    </section>
+</main>
+
+<footer class="foot wrap">
+  本日报共 <b style="color:var(--mut)">3</b> 条 ｜ 数据来源：公开资讯渠道自动化聚合，每条附原文出处<br>
+  生成于 12月20日 08:00（北京时间） ｜ 收录区间 12月19日 08:00（北京时间） – 12月20日 08:00（北京时间）
+</footer>
+
+
+        <div class="modal" id="opp-modal-1">
+          <div class="modal-mask" onclick="closeOpp(1)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(1)" title="关闭">×</button>
+            <div class="modal-tag">国内 · 合规服务型</div>
+            <h3 class="modal-title">抖音耐消品商家的「质保话术整改包」：把终身质保改成对象＋年限</h3>
+            <p class="modal-signal">信号依据：抖音电商 12 月 15 日挂出《关于耐消品的质保宣传治理公告》：自查整改期到 12 月 20 日，12 月 21 日起加强排查处置，点名「终身/永久质保」「只换不修」、整机与核心部件混写、主播口播与商品页不一致（如口播质保十年、商品页写的整机 3 年＋电机 10 年），处置含警告、下架、限制经营、资金管控。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>抖音上卖家电、家居、按摩椅、清洁电器、家具的耐消品商家，尤其是自己开播或请了代运营的店；从抖音直播间、小店后台服务市场和家电家居产业带的代运营群里找运营负责人。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>平台查的是商品页、主图、短视频脚本、直播口播稿四类物料里的话术是否「说得到做得到」。交付一张「物料—现有话术—改成对象＋年限」对照表、一份开播前留档模板，按店收费。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>会写直播脚本、看得懂公告的 1–2 人就能做，AI 把商品页和旧脚本批量过一遍筛出含「终身/永久/只换不修」的句子；不需要售后资质，也不用碰货。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低（估算 2000–5000 元）：用公告与典型案例做样本、出一份对照表模板；首单给 1 家店免费过一遍在售 SKU 换案例，之后按店收整改费＋月度脚本审核费（估算每店几百到几千元）。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>第一，别承诺「包过」或「保证不处置」，处置权在平台，你只能交整改结果；第二，质保年限必须由商家向售后确认后再写，自己按常识改成「整机 3 年」写错了算你的；第三，只改商品页没用，直播间旧脚本、提前拍好的短视频和主图贴片不改，12 月 21 日后照样被查。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>今天导出 3 家家电/家居店的商品页质保文案和近 5 场直播脚本，筛出含「终身/永久/只换不修/质保 X 年」的句子，做成对照表样本私信运营负责人。</p></div>
+            </div>
+            <a class="opp-link" href="https://www.fuwushang365.com/article/naixiao-pinzhi-baozhi-xuanchuan-zhili-gonggao-1215-zicha-1220-1221-chuzhi" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+        <div class="modal" id="opp-modal-2">
+          <div class="modal-mask" onclick="closeOpp(2)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(2)" title="关闭">×</button>
+            <div class="modal-tag">国内 · 平台窗口期</div>
+            <h3 class="modal-title">微信小店服饰领航激励：帮外站服饰商家做「货架商品卡」迁店素材包</h3>
+            <p class="modal-signal">信号依据：微信小店 12 月 18 日发布「服饰领航激励计划」：12 月 21 日至 2027 年 1 月 31 日，报名审核通过的服饰内衣、运动户外、鞋靴、箱包皮具、家纺商家，货架交易技术服务费降至 1%，单店减佣结算额最高 800 万元，并向有淘天 iFashion 标签或抖音近 12 个月结算达 1000 万元（服饰内衣）/600 万元的企业店开放。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>在淘宝、天猫、抖音已有一定销量的服饰、运动户外、鞋靴、箱包、家纺企业店；从这些平台服饰类目的店铺榜、产业带服务商和微信小店商家群里找电商负责人。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>平台给降佣和冷启动流量的前提是货架商品卡达标：上传商品视频、4:3 主图、支持七天无理由并开运费险、售价不高于近 7 天最低价且不高于外站同款价。交付一批达标商品卡素材＋报名材料清单，帮商家在双列推荐流里被点开。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>做服饰图文、短视频的 1–3 人内容团队，配上会拍照剪辑的伙伴就能交付，AI 批量出脚本、改图、做 4:3 构图；不需要店铺经营经验，按店按 SKU 收费。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低（估算 3000–8000 元）：一台能拍服装的相机或手机＋基础灯光；按套收（估算每 20 个 SKU 一两千到数千元），先做 3 个 SKU 的样片换单。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>第一，外站商家须为企业店或旗舰店、专营店等非个人店，且与微信小店主体一致或关联，个人店和个体户报不了名，别干完活才发现客户没资格；第二，售价有「不高于近 7 天最低价＋外站同款价」的硬红线，改页面时别顺手抬价丢掉流量；第三，活动只到 2027 年 1 月 31 日，一次性的迁店素材吃完就没了，优先盯带「品牌好店/热销好店/服务好店」标的站内商家更稳。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>挑 5 家在淘天或抖音做到千万级、微信小店商品卡还没素材的服饰店，各出 3 个 SKU 的 4:3 主图＋15 秒视频样片，附报名资格自查表私信电商负责人。</p></div>
+            </div>
+            <a class="opp-link" href="https://www.ebrun.com/20261218/729882.shtml" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+        <div class="modal" id="opp-modal-3">
+          <div class="modal-mask" onclick="closeOpp(3)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(3)" title="关闭">×</button>
+            <div class="modal-tag">外贸 · 合规服务型</div>
+            <h3 class="modal-title">TikTok Shop 美区直播和视频的「实拍化」整改</h3>
+            <p class="modal-signal">信号依据：TikTok Shop 美国站 12 月 18 日更新高质量视频与直播要求：推广视频和直播须有动态画面、真人出镜和清晰音画，禁止长时间静态画面或商品详情页截图，静态/动图画面超过直播 50% 可能触发处置；商品须多角度展示、如实说明尺寸材质配件与翻新/样品状态，价格、折扣、库存紧缺宣称须可核验，违规可下架、限功能、扣分。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>做 TikTok Shop 美国站的国内跨境卖家、代运营和达人团队；从跨境卖家群、TikTok 美区服务商和产业带出海服务群里找运营。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>不少美区店铺还在用静态商品图、详情页截图做带货视频，或让无人出镜的直播挂着放；交付一份直播及短视频「实拍化」脚本清单、多角度拍摄模板和宣称核对表，帮卖家在被限流扣分前改完。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>会写英文脚本、会用剪映或 CapCut 的 2–3 人团队就能接，AI 帮出英文脚本和合规核对；完全没碰过跨境的读者先当案例看，你的机会在第 1、2 条。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低（估算 1000–3000 元）：整理规则清单和脚本模板、做 1 条英文样片；按条或按月收代写脚本与审片费（估算每店每月一两千元起）。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>第一，素材里说的价格、折扣、库存必须和卖家后台一致，写「仅剩 3 件」却查不到证据，扣的是卖家的分；第二，商品要卖家自己实拍，别承诺「包拍包出片」，国内团队远程拍不了美国商品；第三，静态画面红线看的是整场比例（超 50% 即高危），换一张封面图过不了关。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>找 5 家美区 TikTok Shop 服饰或家居店，把其近 10 条带货视频按「静态画面占比」过一遍，各出一页问题清单＋3 条实拍脚本，私信运营。</p></div>
+            </div>
+            <a class="opp-link" href="https://www.niceggie.com/en/news/tiktok-shop-us-updates-high-quality-video-and-livestream-requirements-2026-6b26e7cfc1ddf0cf5874c791" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+
+<button class="to-top" id="toTop" title="回到顶部">↑</button>
+<script>
+(function(){
+  var btn=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    btn.classList.toggle('show', window.scrollY>520);
+  });
+  btn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.openOpp=function(i){document.getElementById('opp-modal-'+i).classList.add('show')};
+  window.closeOpp=function(i){document.getElementById('opp-modal-'+i).classList.remove('show')};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){document.querySelectorAll('.modal.show').forEach(function(m){m.classList.remove('show')})}
+  });
+})();
+</script>
+</body>
+</html>
