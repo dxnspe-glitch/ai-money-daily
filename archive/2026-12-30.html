@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI HOT 日报 · 2026年12月30日 星期三</title>
+<style>
+:root{
+  --bg:#0c0e14; --bg2:#11141d; --card:#161a25; --card2:#1b2030;
+  --bd:#232a3a; --tx:#e7ecf5; --mut:#9aa6bd; --mut2:#6b768c;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:radial-gradient(1200px 600px at 80% -10%,#1a1f33 0%,var(--bg) 55%) fixed,var(--bg);
+  color:var(--tx); line-height:1.6; padding-bottom:80px;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* HERO */
+.hero{padding:54px 0 26px;text-align:center}
+.kicker{
+  display:inline-block;font-size:13px;letter-spacing:3px;color:var(--mut);
+  border:1px solid var(--bd);border-radius:999px;padding:5px 16px;margin-bottom:18px;
+  background:rgba(255,255,255,.02)
+}
+.hero h1{
+  font-size:clamp(34px,6vw,60px);font-weight:800;letter-spacing:-1px;line-height:1.1;
+  background:linear-gradient(92deg,#a78bfa 0%,#60a5fa 38%,#34d399 70%,#f472b6 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero .date{font-size:clamp(16px,2.4vw,22px);color:var(--tx);font-weight:600;margin-top:10px}
+.hero .sub{color:var(--mut);font-size:14px;margin-top:6px}
+.hero .meta{color:var(--mut2);font-size:13px;margin-top:4px}
+.hstats{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+.hstat{
+  background:linear-gradient(180deg,var(--card),var(--card2));
+  border:1px solid var(--bd);border-radius:16px;padding:16px 22px;min-width:148px;
+  display:flex;flex-direction:column;align-items:center;gap:2px;
+  border-top:3px solid var(--c);
+}
+.hstat-emoji{font-size:22px}
+.hstat-num{font-size:30px;font-weight:800;color:var(--c);line-height:1.1}
+.hstat-label{font-size:12.5px;color:var(--mut)}
+
+/* NAV */
+.nav{
+  position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);
+  background:rgba(12,14,20,.82);border-bottom:1px solid var(--bd);
+  margin-top:14px;
+}
+.nav-inner{display:flex;flex-wrap:wrap;gap:6px;padding:11px 20px;max-width:1180px;margin:0 auto}
+.nav-link{
+  display:inline-flex;align-items:center;gap:7px;font-size:13.5px;color:var(--mut);
+  padding:7px 13px;border:1px solid var(--bd);border-radius:999px;
+  transition:.18s;background:rgba(255,255,255,.02)
+}
+.nav-link:hover{color:var(--tx);border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
+.nav-link .dot{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.nav-link .cnt{font-size:11px;color:var(--mut2);background:rgba(255,255,255,.05);border-radius:999px;padding:1px 7px}
+
+/* SECTIONS */
+.section{padding:38px 0 6px;scroll-margin-top:64px}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.sec-emoji{font-size:26px}
+.sec-title{font-size:23px;font-weight:750}
+.sec-cnt{margin-left:auto;font-size:13px;color:var(--mut);
+  border:1px solid var(--bd);border-radius:999px;padding:3px 12px;background:rgba(255,255,255,.02)}
+.sec-title::after{content:"";display:block;height:3px;width:46px;margin-top:6px;border-radius:3px;background:var(--c)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.card{
+  background:linear-gradient(180deg,var(--card),var(--card2));
+  border:1px solid var(--bd);border-radius:16px;padding:18px 18px 16px;
+  display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden;
+  transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease
+}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--c);opacity:.85}
+.card:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 14px 34px -16px var(--c)}
+.card-top{display:flex;align-items:center;gap:10px}
+.badge{
+  font-size:14px;font-weight:800;color:var(--c);min-width:38px;height:30px;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:color-mix(in srgb,var(--c) 14%,transparent);
+  border:1px solid color-mix(in srgb,var(--c) 40%,transparent);border-radius:9px
+}
+.chip{
+  font-size:12px;color:var(--mut);background:rgba(255,255,255,.04);
+  border:1px solid var(--bd);border-radius:999px;padding:4px 11px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%
+}
+.card-title{font-size:16.5px;font-weight:700;line-height:1.42}
+.card-title a{transition:.15s}
+.card-title a:hover{color:var(--c)}
+.card-sum{font-size:14px;color:var(--mut);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  border-top:1px solid var(--bd);padding-top:11px;margin-top:2px}
+.time{font-size:12.5px;color:var(--mut2)}
+.orig{font-size:13px;font-weight:600;color:var(--c);
+  border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:9px;padding:5px 12px;
+  transition:.15s;white-space:nowrap}
+.orig:hover{background:var(--c);color:#0c0e14}
+.card.opp{background:linear-gradient(180deg,#1a1526,#211a2e)}
+.opp-btn{
+  font-size:13px;font-weight:600;color:#f59e0b;cursor:pointer;
+  background:color-mix(in srgb,#f59e0b 12%,transparent);
+  border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);border-radius:9px;
+  padding:6px 14px;transition:.15s;font-family:inherit
+}
+.opp-btn:hover{background:#f59e0b;color:#0c0e14}
+
+/* 商机详情模态框 */
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.show{display:flex}
+.modal-mask{position:absolute;inset:0;background:rgba(6,8,14,.72);backdrop-filter:blur(4px)}
+.modal-box{
+  position:relative;max-width:600px;width:100%;max-height:86vh;overflow:auto;
+  background:linear-gradient(180deg,#1b2030,#151927);
+  border:1px solid color-mix(in srgb,#f59e0b 40%,var(--bd));border-radius:18px;
+  padding:24px 26px;box-shadow:0 24px 60px -20px rgba(0,0,0,.6)
+}
+.modal-close{
+  position:absolute;top:14px;right:16px;width:34px;height:34px;border-radius:10px;
+  background:rgba(255,255,255,.06);border:1px solid var(--bd);color:var(--mut);
+  font-size:19px;line-height:1;cursor:pointer;transition:.15s
+}
+.modal-close:hover{color:var(--tx);border-color:var(--mut)}
+.modal-tag{display:inline-block;font-size:12px;color:#f59e0b;border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);
+  border-radius:999px;padding:3px 12px;background:color-mix(in srgb,#f59e0b 10%,transparent);margin-bottom:10px}
+.modal-title{font-size:21px;font-weight:750;line-height:1.35;margin-bottom:8px}
+.modal-signal{font-size:13.5px;color:var(--mut);background:rgba(255,255,255,.03);
+  border:1px solid var(--bd);border-radius:12px;padding:10px 14px;margin-bottom:16px}
+.modal-body{display:flex;flex-direction:column;gap:14px}
+.mrow{display:flex;flex-direction:column;gap:4px}
+.mk{font-size:12.5px;font-weight:600;color:#f59e0b;letter-spacing:.5px}
+.mrow p{font-size:14px;color:var(--tx);line-height:1.65;white-space:pre-line}
+.mrow.warn{border-left:3px solid #f87171;background:rgba(248,113,113,.06);
+  border-radius:0 10px 10px 0;padding:6px 14px 8px 12px;margin-left:2px}
+.mk.warn{color:#f87171}
+.opp-link{display:inline-block;margin-top:18px;font-size:13.5px;font-weight:600;color:#f59e0b;
+  border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);border-radius:9px;padding:7px 14px;transition:.15s}
+.opp-link:hover{background:#f59e0b;color:#0c0e14}
+
+/* FOOTER */
+.foot{margin-top:46px;padding:22px 0 8px;border-top:1px solid var(--bd);
+  color:var(--mut2);font-size:13px;text-align:center;line-height:1.9}
+.foot a{color:var(--mut)}
+.to-top{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:linear-gradient(135deg,#a78bfa,#60a5fa);color:#0c0e14;font-size:20px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 10px 26px -10px #60a5fa;opacity:0;pointer-events:none;transition:.25s;z-index:30
+}
+.to-top.show{opacity:1;pointer-events:auto}
+@media(max-width:560px){.hstat{min-width:44%}.hero{padding-top:38px}}
+</style>
+</head>
+<body>
+<header class="hero wrap">
+  <span class="kicker">AI · HOT · DAILY</span>
+  <h1>AI HOT 日报</h1>
+  <div class="date">2026年12月30日 星期三</div>
+  <div class="sub">今日 AI 圈精选 · 共 7 条</div>
+  <div class="meta">生成于 12月30日 08:00（北京时间） ｜ 收录区间 12月29日 08:00（北京时间） – 12月30日 08:00（北京时间）</div>
+  <div class="hstats"><div class="hstat" style="--c:#a78bfa"><span class="hstat-emoji">🧠</span><span class="hstat-num">1</span><span class="hstat-label">模型发布/更新</span></div><div class="hstat" style="--c:#34d399"><span class="hstat-emoji">📊</span><span class="hstat-num">4</span><span class="hstat-label">行业动态</span></div><div class="hstat" style="--c:#f472b6"><span class="hstat-emoji">💡</span><span class="hstat-num">2</span><span class="hstat-label">技巧与观点</span></div><div class="hstat" style="--c:#f59e0b"><span class="hstat-emoji">💡</span><span class="hstat-num">3</span><span class="hstat-label">今日商机</span></div></div>
+</header>
+
+<nav class="nav"><div class="nav-inner"><a class="nav-link" href="#sec-models" style="--c:#a78bfa"><span class="dot"></span>模型发布/更新<span class="cnt">1</span></a><a class="nav-link" href="#sec-industry" style="--c:#34d399"><span class="dot"></span>行业动态<span class="cnt">4</span></a><a class="nav-link" href="#sec-tips" style="--c:#f472b6"><span class="dot"></span>技巧与观点<span class="cnt">2</span></a><a class="nav-link" href="#sec-opportunities" style="--c:#f59e0b"><span class="dot"></span>今日商机<span class="cnt">3</span></a></div></nav>
+
+<main class="wrap">
+
+    <section id="sec-models" class="section" style="--c:#a78bfa">
+      <div class="sec-head">
+        <span class="sec-emoji">🧠</span>
+        <h2 class="sec-title">模型发布/更新</h2>
+        <span class="sec-cnt">1 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#a78bfa">
+          <div class="card-top">
+            <span class="badge">01</span>
+            <span class="chip" title="字节 Seed 研究动态">字节 Seed 研究动态</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83" target="_blank" rel="noopener noreferrer">字节 Seed 发布 SeedWorld 1.0 Preview 世界模型</a>
+          </h3>
+          <p class="card-sum">字节 Seed 正式推出 SeedWorld 世界模型，SeedWorld 1.0 Preview 已面向受邀企业合作…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月30日 星期三</span>
+            <a class="orig" href="https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-industry" class="section" style="--c:#34d399">
+      <div class="sec-head">
+        <span class="sec-emoji">📊</span>
+        <h2 class="sec-title">行业动态</h2>
+        <span class="sec-cnt">4 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">02</span>
+            <span class="chip" title="Google Blog：AI（RSS）">Google Blog：AI（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener noreferrer">谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码</a>
+          </h3>
+          <p class="card-sum">谷歌官方披露，2026年12月24日至25日其托管 Gemini 模型的独立云端测试环境遭网络入侵，攻击者利用涉及员工…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月30日 星期三</span>
+            <a class="orig" href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">03</span>
+            <span class="chip" title="IT之家·人工智能">IT之家·人工智能</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.ithome.com/1/048/825.htm" target="_blank" rel="noopener noreferrer">投资者认为 OpenAI 须大幅提高营收才能支撑超万亿美元潜在估值</a>
+          </h3>
+          <p class="card-sum">据《金融时报》报道，OpenAI 投资者认为公司须削减成本并证明能靠庞大用户群盈利，才能以超 1 万亿美元估值于 20…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月30日 星期三</span>
+            <a class="orig" href="https://www.ithome.com/1/048/825.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">04</span>
+            <span class="chip" title="X：Addy Osmani (@addyosmani)">X：Addy Osmani (@addyosmani)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/addyosmani/status/2137782466043654191" target="_blank" rel="noopener noreferrer">Anthropic 就 Claude 应用指纹检测致歉</a>
+          </h3>
+          <p class="card-sum">Anthropic 的 Addy Osmani 就 Claude 应用中的系统指纹检测致歉，承认代码范围超出必要且缺乏…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月30日 星期三</span>
+            <a class="orig" href="https://x.com/addyosmani/status/2137782466043654191" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">05</span>
+            <span class="chip" title="IT之家·人工智能">IT之家·人工智能</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.ithome.com/1/049/101.htm" target="_blank" rel="noopener noreferrer">日媒报道称中国 AI 企业向华为昇腾集结，中芯国际代工开工率达 97%</a>
+          </h3>
+          <p class="card-sum">《日经中文网》报道称 DeepSeek、月之暗面、稀宇科技等中国 AI 企业围绕华为昇腾芯片深化合作，通过技术共享应对…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月30日 星期三</span>
+            <a class="orig" href="https://www.ithome.com/1/049/101.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-tips" class="section" style="--c:#f472b6">
+      <div class="sec-head">
+        <span class="sec-emoji">💡</span>
+        <h2 class="sec-title">技巧与观点</h2>
+        <span class="sec-cnt">2 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#f472b6">
+          <div class="card-top">
+            <span class="badge">06</span>
+            <span class="chip" title="公众号：数字生命卡兹克">公众号：数字生命卡兹克</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://mp.weixin.qq.com/s/XkgIQf1z6OR-Ggl42WWLhQ" target="_blank" rel="noopener noreferrer">数字生命卡兹克分享AI辅助短视频制作全套工作流</a>
+          </h3>
+          <p class="card-sum">数字生命卡兹克毫无保留地分享团队折腾一年的AI辅助短视频制作全流程，覆盖脚本设计、粗剪、AI视频素材、代码动效、精剪配…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月30日 星期三</span>
+            <a class="orig" href="https://mp.weixin.qq.com/s/XkgIQf1z6OR-Ggl42WWLhQ" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#f472b6">
+          <div class="card-top">
+            <span class="badge">07</span>
+            <span class="chip" title="Manus：Blog（网页）">Manus：Blog（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://manus.im/zh-cn/blog/how-manus-evaluates-models-across-tasks" target="_blank" rel="noopener noreferrer">Manus 详解如何跨任务评估模型</a>
+          </h3>
+          <p class="card-sum">Manus 官方博客介绍其模型评估体系，覆盖深度研究、Web 开发、数据分析、文档幻灯片、电子表格和视频创作六大场景，…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月30日 星期三</span>
+            <a class="orig" href="https://manus.im/zh-cn/blog/how-manus-evaluates-models-across-tasks" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+
+    <section id="sec-opportunities" class="section" style="--c:#f59e0b">
+      <div class="sec-head">
+        <span class="sec-emoji">💡</span>
+        <h2 class="sec-title">今日商机</h2>
+        <span class="sec-cnt">3 条</span>
+      </div>
+      <div class="grid">
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 01</span>
+            <span class="chip">国内·政策窗口期</span>
+          </div>
+          <h3 class="card-title">2027国补换品类：帮清洁机器人与适老门店做「能补什么＋怎么领」内容包</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>12月29日国家发改委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》，12月30日央媒密集解读：手机、冰箱、空调等整机退出中央补贴，新增扫地/擦窗机器人补售价15%、每件不超500元，扶手/淋浴椅补30%、每人不超500元，一级能效燃气灶具/热水器与一级水效坐便器/淋浴器补15%、每件不超500元，北方煤改气壁挂炉补30%、每户不超1800元。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(1)">查看分析</button>
+          </div>
+        </article>
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 02</span>
+            <span class="chip">国内·平台规则窗口期</span>
+          </div>
+          <h3 class="card-title">微信小店「专营店」12月30日生效：帮多品牌经销商做认证材料与采购凭证清单</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>微信小店《「专营店」准入及管理规则》公示期12月23日至29日、预计12月30日生效：开放运动户外、宠物生活、玩具乐器、箱包皮具、钟表、食品饮料（部分）、母婴（部分）、成人用品（限计生）、服饰内衣（限配件）9个类目，要求外站官方旗舰店/旗舰店/专营店/专卖店、主体一致、经营满6或12个月、近1年品牌GMV达行业门槛，新增联营合同与采购证明两类品牌资质。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(2)">查看分析</button>
+          </div>
+        </article>
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 03</span>
+            <span class="chip">外贸·合规窗口期</span>
+          </div>
+          <h3 class="card-title">欧盟EUDR 12月30日强制生效：帮欧洲站卖家做SKU范围筛查与DDS编号核对清单</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>欧盟《零毁林法规》（EUDR，要求木材、牛、可可、咖啡、油棕、大豆、天然橡胶及衍生品证明不来自毁林地块）主要义务12月30日对大中型经营者及贸易商强制适用，原EUTR木制品与纸制品连小微也无宽限期；放行须有状态为AVAILABLE的DDS参考编号并填TARIC码C716，eBay欧盟路向同日起按商品明细收DDS或TARIC，TikTok Shop自12月24日起已下架未达标商品。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(3)">查看分析</button>
+          </div>
+        </article></div>
+    </section>
+</main>
+
+<footer class="foot wrap">
+  本日报共 <b style="color:var(--mut)">7</b> 条 ｜ 数据来源：公开资讯渠道自动化聚合，每条附原文出处<br>
+  生成于 12月30日 08:00（北京时间） ｜ 收录区间 12月29日 08:00（北京时间） – 12月30日 08:00（北京时间）
+</footer>
+
+
+        <div class="modal" id="opp-modal-1">
+          <div class="modal-mask" onclick="closeOpp(1)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(1)" title="关闭">×</button>
+            <div class="modal-tag">国内·政策窗口期</div>
+            <h3 class="modal-title">2027国补换品类：帮清洁机器人与适老门店做「能补什么＋怎么领」内容包</h3>
+            <p class="modal-signal">信号依据：12月29日国家发改委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》，12月30日央媒密集解读：手机、冰箱、空调等整机退出中央补贴，新增扫地/擦窗机器人补售价15%、每件不超500元，扶手/淋浴椅补30%、每人不超500元，一级能效燃气灶具/热水器与一级水效坐便器/淋浴器补15%、每件不超500元，北方煤改气壁挂炉补30%、每户不超1800元。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>本地扫地机器人、适老卫浴、燃气灶具与壁挂炉门店老板；通过本地家电建材商家群、异业合作和同城短视频私信触达。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>品类一换，门店旧海报和导购话术全部作废，顾客进店第一句问的是「今年还补不补、补多少」；交付「一页补贴对照表＋朋友圈与短视频口播稿＋下单核销材料清单」，按门店收一次性包或按月收内容更新费。补贴申领与核销以当地细则为准，交付的是说明与整理，不代办资格审批。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>活是读政策原文、做对照表、拍门店实拍和写口头话术，AI 辅助出初稿与表格，1–2 人内容小团队可同时服务多家门店；买家是门店老板和小团队负责人，不需要开发能力或补贴代办资质。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低（估算：0–500 元，主要是表格模板、本地实拍交通与剪辑工具；不进货、不垫补贴款）。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>别再按去年的「手机家电国补」做物料，2027 年中央清单已不含这些品类，地方是否自补要逐城查发改、商务部门细则；补贴由消费者申领，别承诺「包过审」或替客户垫付，发票、安装凭证与旧机回收记录缺一项都可能核销失败。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>挑一家扫地机器人或适老卫浴门店，免费出一页「2027 能补哪几样、各补多少」对照表，附 3 条到店口播后报月度内容价。</p></div>
+            </div>
+            <a class="opp-link" href="https://news.qq.com/rain/a/20261230A05XHV00" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+        <div class="modal" id="opp-modal-2">
+          <div class="modal-mask" onclick="closeOpp(2)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(2)" title="关闭">×</button>
+            <div class="modal-tag">国内·平台规则窗口期</div>
+            <h3 class="modal-title">微信小店「专营店」12月30日生效：帮多品牌经销商做认证材料与采购凭证清单</h3>
+            <p class="modal-signal">信号依据：微信小店《「专营店」准入及管理规则》公示期12月23日至29日、预计12月30日生效：开放运动户外、宠物生活、玩具乐器、箱包皮具、钟表、食品饮料（部分）、母婴（部分）、成人用品（限计生）、服饰内衣（限配件）9个类目，要求外站官方旗舰店/旗舰店/专营店/专卖店、主体一致、经营满6或12个月、近1年品牌GMV达行业门槛，新增联营合同与采购证明两类品牌资质。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>在天猫/淘宝、京东、抖音经营两个及以上品牌、打算开微信小店专营店的经销商与代理商；通过品牌经销商群、电商服务商社群和行业展会触达。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>新规把资质拆成外站经营证明、主体一致、品牌资质和采购发票四道关，还新增「一票一用」和6个月复核；交付「准入自测表＋材料清单＋发票与授权有效期台账」，按店收一次性整理费，避免反复被驳回。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>活是读规则、核材料、做表格和提醒复核时间，内容型运营与2–4人小团队即可承接，AI 辅助生成清单与核对表；买家是品牌经销商和小团队负责人，不需要开发背景。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低（估算：0–300 元，主要是表格模板与核验工时；开店保证金由商家自缴）。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>采购发票首次金额门槛不低（食品饮料≥50万元、宠物生活≥20万元，以系统提示为准），且按季度复验红冲状态，红冲发票对应商品直接下架；别碰买票、借主体或伪造外站流水，观察期内日支付订单还限1000单，材料不实会被驳回并影响后续申请。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>拿一家多品牌经销商的外站店铺信息，填一份「专营店准入自测表＋缺件清单」，再报材料整理价。</p></div>
+            </div>
+            <a class="opp-link" href="https://store.weixin.qq.com/chengzhang/webdoc/wiki/10496/8bb8e371751a6903/growth_center_rule_for_store/28" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+        <div class="modal" id="opp-modal-3">
+          <div class="modal-mask" onclick="closeOpp(3)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(3)" title="关闭">×</button>
+            <div class="modal-tag">外贸·合规窗口期</div>
+            <h3 class="modal-title">欧盟EUDR 12月30日强制生效：帮欧洲站卖家做SKU范围筛查与DDS编号核对清单</h3>
+            <p class="modal-signal">信号依据：欧盟《零毁林法规》（EUDR，要求木材、牛、可可、咖啡、油棕、大豆、天然橡胶及衍生品证明不来自毁林地块）主要义务12月30日对大中型经营者及贸易商强制适用，原EUTR木制品与纸制品连小微也无宽限期；放行须有状态为AVAILABLE的DDS参考编号并填TARIC码C716，eBay欧盟路向同日起按商品明细收DDS或TARIC，TikTok Shop自12月24日起已下架未达标商品。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>做欧洲站木家具、纸制品、皮革鞋包、橡胶件等品类的中小跨境卖家与代运营小团队；通过跨境卖家群、欧洲站合规交流群和物流服务商转介绍触达。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>不补编号，货可能卡在港口、链接被下架；交付「按HS/CN编码筛出的受控SKU清单＋向欧盟进口商索要DDS编号的话术与核对表＋各平台后台回填清单」，按店铺或按SKU数量收一次性服务费。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>活是拉SKU编码表、逐项对编号、整理回填台账，运营型小团队和细心的内容型选手即可承接，AI 辅助批量筛编码与起草询证话术；没做过欧洲合规的读者先当案例看，你的机会在前两条。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低（估算：0–500 元，主要是表格模板、编码核对工时；DDS申报与检测由欧盟责任主体或卖家另行承担）。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>FSC等森林认证替代不了DDS编号，中国低风险只减检查不免义务；草稿号、测试环境号都不算数，应急编号00EU0000000000仅限官方状态页确认停机超60分钟且故障期间报关，不是补报后门；别替客户编造产地坐标，也要提醒新旧批次拆分留存过渡期凭证。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>拿一家欧洲站店铺的SKU表，按HS编码筛出受控品并做一页「DDS编号核对＋后台回填清单」，附询证话术试报价。</p></div>
+            </div>
+            <a class="opp-link" href="https://www.scea.co/trends/show/id/4446.html" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+
+<button class="to-top" id="toTop" title="回到顶部">↑</button>
+<script>
+(function(){
+  var btn=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    btn.classList.toggle('show', window.scrollY>520);
+  });
+  btn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.openOpp=function(i){document.getElementById('opp-modal-'+i).classList.add('show')};
+  window.closeOpp=function(i){document.getElementById('opp-modal-'+i).classList.remove('show')};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){document.querySelectorAll('.modal.show').forEach(function(m){m.classList.remove('show')})}
+  });
+})();
+</script>
+</body>
+</html>
