@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI HOT 日报 · 2026年12月31日 星期四</title>
+<style>
+:root{
+  --bg:#0c0e14; --bg2:#11141d; --card:#161a25; --card2:#1b2030;
+  --bd:#232a3a; --tx:#e7ecf5; --mut:#9aa6bd; --mut2:#6b768c;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:radial-gradient(1200px 600px at 80% -10%,#1a1f33 0%,var(--bg) 55%) fixed,var(--bg);
+  color:var(--tx); line-height:1.6; padding-bottom:80px;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* HERO */
+.hero{padding:54px 0 26px;text-align:center}
+.kicker{
+  display:inline-block;font-size:13px;letter-spacing:3px;color:var(--mut);
+  border:1px solid var(--bd);border-radius:999px;padding:5px 16px;margin-bottom:18px;
+  background:rgba(255,255,255,.02)
+}
+.hero h1{
+  font-size:clamp(34px,6vw,60px);font-weight:800;letter-spacing:-1px;line-height:1.1;
+  background:linear-gradient(92deg,#a78bfa 0%,#60a5fa 38%,#34d399 70%,#f472b6 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero .date{font-size:clamp(16px,2.4vw,22px);color:var(--tx);font-weight:600;margin-top:10px}
+.hero .sub{color:var(--mut);font-size:14px;margin-top:6px}
+.hero .meta{color:var(--mut2);font-size:13px;margin-top:4px}
+.hstats{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+.hstat{
+  background:linear-gradient(180deg,var(--card),var(--card2));
+  border:1px solid var(--bd);border-radius:16px;padding:16px 22px;min-width:148px;
+  display:flex;flex-direction:column;align-items:center;gap:2px;
+  border-top:3px solid var(--c);
+}
+.hstat-emoji{font-size:22px}
+.hstat-num{font-size:30px;font-weight:800;color:var(--c);line-height:1.1}
+.hstat-label{font-size:12.5px;color:var(--mut)}
+
+/* NAV */
+.nav{
+  position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);
+  background:rgba(12,14,20,.82);border-bottom:1px solid var(--bd);
+  margin-top:14px;
+}
+.nav-inner{display:flex;flex-wrap:wrap;gap:6px;padding:11px 20px;max-width:1180px;margin:0 auto}
+.nav-link{
+  display:inline-flex;align-items:center;gap:7px;font-size:13.5px;color:var(--mut);
+  padding:7px 13px;border:1px solid var(--bd);border-radius:999px;
+  transition:.18s;background:rgba(255,255,255,.02)
+}
+.nav-link:hover{color:var(--tx);border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
+.nav-link .dot{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.nav-link .cnt{font-size:11px;color:var(--mut2);background:rgba(255,255,255,.05);border-radius:999px;padding:1px 7px}
+
+/* SECTIONS */
+.section{padding:38px 0 6px;scroll-margin-top:64px}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.sec-emoji{font-size:26px}
+.sec-title{font-size:23px;font-weight:750}
+.sec-cnt{margin-left:auto;font-size:13px;color:var(--mut);
+  border:1px solid var(--bd);border-radius:999px;padding:3px 12px;background:rgba(255,255,255,.02)}
+.sec-title::after{content:"";display:block;height:3px;width:46px;margin-top:6px;border-radius:3px;background:var(--c)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.card{
+  background:linear-gradient(180deg,var(--card),var(--card2));
+  border:1px solid var(--bd);border-radius:16px;padding:18px 18px 16px;
+  display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden;
+  transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease
+}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--c);opacity:.85}
+.card:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 14px 34px -16px var(--c)}
+.card-top{display:flex;align-items:center;gap:10px}
+.badge{
+  font-size:14px;font-weight:800;color:var(--c);min-width:38px;height:30px;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:color-mix(in srgb,var(--c) 14%,transparent);
+  border:1px solid color-mix(in srgb,var(--c) 40%,transparent);border-radius:9px
+}
+.chip{
+  font-size:12px;color:var(--mut);background:rgba(255,255,255,.04);
+  border:1px solid var(--bd);border-radius:999px;padding:4px 11px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%
+}
+.card-title{font-size:16.5px;font-weight:700;line-height:1.42}
+.card-title a{transition:.15s}
+.card-title a:hover{color:var(--c)}
+.card-sum{font-size:14px;color:var(--mut);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  border-top:1px solid var(--bd);padding-top:11px;margin-top:2px}
+.time{font-size:12.5px;color:var(--mut2)}
+.orig{font-size:13px;font-weight:600;color:var(--c);
+  border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:9px;padding:5px 12px;
+  transition:.15s;white-space:nowrap}
+.orig:hover{background:var(--c);color:#0c0e14}
+.card.opp{background:linear-gradient(180deg,#1a1526,#211a2e)}
+.opp-btn{
+  font-size:13px;font-weight:600;color:#f59e0b;cursor:pointer;
+  background:color-mix(in srgb,#f59e0b 12%,transparent);
+  border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);border-radius:9px;
+  padding:6px 14px;transition:.15s;font-family:inherit
+}
+.opp-btn:hover{background:#f59e0b;color:#0c0e14}
+
+/* 商机详情模态框 */
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.show{display:flex}
+.modal-mask{position:absolute;inset:0;background:rgba(6,8,14,.72);backdrop-filter:blur(4px)}
+.modal-box{
+  position:relative;max-width:600px;width:100%;max-height:86vh;overflow:auto;
+  background:linear-gradient(180deg,#1b2030,#151927);
+  border:1px solid color-mix(in srgb,#f59e0b 40%,var(--bd));border-radius:18px;
+  padding:24px 26px;box-shadow:0 24px 60px -20px rgba(0,0,0,.6)
+}
+.modal-close{
+  position:absolute;top:14px;right:16px;width:34px;height:34px;border-radius:10px;
+  background:rgba(255,255,255,.06);border:1px solid var(--bd);color:var(--mut);
+  font-size:19px;line-height:1;cursor:pointer;transition:.15s
+}
+.modal-close:hover{color:var(--tx);border-color:var(--mut)}
+.modal-tag{display:inline-block;font-size:12px;color:#f59e0b;border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);
+  border-radius:999px;padding:3px 12px;background:color-mix(in srgb,#f59e0b 10%,transparent);margin-bottom:10px}
+.modal-title{font-size:21px;font-weight:750;line-height:1.35;margin-bottom:8px}
+.modal-signal{font-size:13.5px;color:var(--mut);background:rgba(255,255,255,.03);
+  border:1px solid var(--bd);border-radius:12px;padding:10px 14px;margin-bottom:16px}
+.modal-body{display:flex;flex-direction:column;gap:14px}
+.mrow{display:flex;flex-direction:column;gap:4px}
+.mk{font-size:12.5px;font-weight:600;color:#f59e0b;letter-spacing:.5px}
+.mrow p{font-size:14px;color:var(--tx);line-height:1.65;white-space:pre-line}
+.mrow.warn{border-left:3px solid #f87171;background:rgba(248,113,113,.06);
+  border-radius:0 10px 10px 0;padding:6px 14px 8px 12px;margin-left:2px}
+.mk.warn{color:#f87171}
+.opp-link{display:inline-block;margin-top:18px;font-size:13.5px;font-weight:600;color:#f59e0b;
+  border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);border-radius:9px;padding:7px 14px;transition:.15s}
+.opp-link:hover{background:#f59e0b;color:#0c0e14}
+
+/* FOOTER */
+.foot{margin-top:46px;padding:22px 0 8px;border-top:1px solid var(--bd);
+  color:var(--mut2);font-size:13px;text-align:center;line-height:1.9}
+.foot a{color:var(--mut)}
+.to-top{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:linear-gradient(135deg,#a78bfa,#60a5fa);color:#0c0e14;font-size:20px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 10px 26px -10px #60a5fa;opacity:0;pointer-events:none;transition:.25s;z-index:30
+}
+.to-top.show{opacity:1;pointer-events:auto}
+@media(max-width:560px){.hstat{min-width:44%}.hero{padding-top:38px}}
+</style>
+</head>
+<body>
+<header class="hero wrap">
+  <span class="kicker">AI · HOT · DAILY</span>
+  <h1>AI HOT 日报</h1>
+  <div class="date">2026年12月31日 星期四</div>
+  <div class="sub">今日 AI 圈精选 · 共 6 条</div>
+  <div class="meta">生成于 12月31日 08:00（北京时间） ｜ 收录区间 12月30日 08:00（北京时间） – 12月31日 08:00（北京时间）</div>
+  <div class="hstats"><div class="hstat" style="--c:#a78bfa"><span class="hstat-emoji">🧠</span><span class="hstat-num">4</span><span class="hstat-label">模型发布/更新</span></div><div class="hstat" style="--c:#34d399"><span class="hstat-emoji">📊</span><span class="hstat-num">1</span><span class="hstat-label">行业动态</span></div><div class="hstat" style="--c:#f472b6"><span class="hstat-emoji">💡</span><span class="hstat-num">1</span><span class="hstat-label">技巧与观点</span></div><div class="hstat" style="--c:#f59e0b"><span class="hstat-emoji">💡</span><span class="hstat-num">3</span><span class="hstat-label">今日商机</span></div></div>
+</header>
+
+<nav class="nav"><div class="nav-inner"><a class="nav-link" href="#sec-models" style="--c:#a78bfa"><span class="dot"></span>模型发布/更新<span class="cnt">4</span></a><a class="nav-link" href="#sec-industry" style="--c:#34d399"><span class="dot"></span>行业动态<span class="cnt">1</span></a><a class="nav-link" href="#sec-tips" style="--c:#f472b6"><span class="dot"></span>技巧与观点<span class="cnt">1</span></a><a class="nav-link" href="#sec-opportunities" style="--c:#f59e0b"><span class="dot"></span>今日商机<span class="cnt">3</span></a></div></nav>
+
+<main class="wrap">
+
+    <section id="sec-models" class="section" style="--c:#a78bfa">
+      <div class="sec-head">
+        <span class="sec-emoji">🧠</span>
+        <h2 class="sec-title">模型发布/更新</h2>
+        <span class="sec-cnt">4 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#a78bfa">
+          <div class="card-top">
+            <span class="badge">01</span>
+            <span class="chip" title="Qwen 官方博客">Qwen 官方博客</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://qwen.ai/blog?id=qwen-image-3.5" target="_blank" rel="noopener noreferrer">阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型</a>
+          </h3>
+          <p class="card-sum">阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月31日 星期四</span>
+            <a class="orig" href="https://qwen.ai/blog?id=qwen-image-3.5" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#a78bfa">
+          <div class="card-top">
+            <span class="badge">02</span>
+            <span class="chip" title="公众号：面壁智能（MiniCPM）">公众号：面壁智能（MiniCPM）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw" target="_blank" rel="noopener noreferrer">面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5</a>
+          </h3>
+          <p class="card-sum">面壁智能发布并开源 MiniCPM-o 5.5，称其为首个原生全双工全模态智能体模型，采用 35B-A3B MoE 架…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月31日 星期四</span>
+            <a class="orig" href="https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#a78bfa">
+          <div class="card-top">
+            <span class="badge">03</span>
+            <span class="chip" title="蚂蚁 inclusionAI：HuggingFace 新模型">蚂蚁 inclusionAI：HuggingFace 新模型</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview" target="_blank" rel="noopener noreferrer">蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview 千亿参数视觉语言模型</a>
+          </h3>
+          <p class="card-sum">蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Air-Preview，一个超过 1…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月31日 星期四</span>
+            <a class="orig" href="https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article>
+        <article class="card" style="--c:#a78bfa">
+          <div class="card-top">
+            <span class="badge">04</span>
+            <span class="chip" title="Fireworks AI（网页）">Fireworks AI（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://fireworks.ai/blog/kimi-k3-2-flash-fireworks/" target="_blank" rel="noopener noreferrer">Kimi K3.2 Flash 上线 Fireworks：在 Harvey LAB: Contracts 排名第一</a>
+          </h3>
+          <p class="card-sum">Moonshot AI 的 Kimi K3.2 Flash 上线 Fireworks serverless，支持 1M…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月31日 星期四</span>
+            <a class="orig" href="https://fireworks.ai/blog/kimi-k3-2-flash-fireworks/" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-industry" class="section" style="--c:#34d399">
+      <div class="sec-head">
+        <span class="sec-emoji">📊</span>
+        <h2 class="sec-title">行业动态</h2>
+        <span class="sec-cnt">1 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#34d399">
+          <div class="card-top">
+            <span class="badge">05</span>
+            <span class="chip" title="The Decoder：AI News（RSS）">The Decoder：AI News（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/" target="_blank" rel="noopener noreferrer">纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作</a>
+          </h3>
+          <p class="card-sum">据纽约时报采访十余名现职和前 SpaceX 员工并查阅内部备忘录的报道，SpaceX 团队花超过一年对比 Grok 与…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月31日 星期四</span>
+            <a class="orig" href="https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+    <section id="sec-tips" class="section" style="--c:#f472b6">
+      <div class="sec-head">
+        <span class="sec-emoji">💡</span>
+        <h2 class="sec-title">技巧与观点</h2>
+        <span class="sec-cnt">1 条</span>
+      </div>
+      <div class="grid">
+        <article class="card" style="--c:#f472b6">
+          <div class="card-top">
+            <span class="badge">06</span>
+            <span class="chip" title="Redwood Research：Blog（RSS）">Redwood Research：Blog（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the" target="_blank" rel="noopener noreferrer">Redwood Research 分析 AI 训练知识产权泄露对前沿模型追赶时间的影响</a>
+          </h3>
+          <p class="card-sum">Redwood Research 发布分析文章，讨论在模型权重安全的前提下，代码、数据管线和算法洞察等训练相关知识产权…</p>
+          <div class="card-foot">
+            <span class="time">🗓 12月31日 星期四</span>
+            <a class="orig" href="https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the" target="_blank" rel="noopener noreferrer">原文 ↗</a>
+          </div>
+        </article></div>
+    </section>
+
+    <section id="sec-opportunities" class="section" style="--c:#f59e0b">
+      <div class="sec-head">
+        <span class="sec-emoji">💡</span>
+        <h2 class="sec-title">今日商机</h2>
+        <span class="sec-cnt">3 条</span>
+      </div>
+      <div class="grid">
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 01</span>
+            <span class="chip">国内·餐饮经营服务型</span>
+          </div>
+          <h3 class="card-title">外卖「补贴十条」落地：帮本地餐饮小店做成本底线表与不靠补贴的到店内容包</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>12月30日市场监管总局发布《外卖平台补贴行为规范十条》，明确平台不得强制商家参加补贴、不得倒逼商家低于成本价售商品、补贴须至少提前7日公开金额与规则；12月29日京沪市场监管部门联合约谈美团外卖、淘宝闪购、京东外卖，三平台承诺《外卖平台保障平台内经营者自主经营权益12项措施》。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(1)">查看分析</button>
+          </div>
+        </article>
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 02</span>
+            <span class="chip">国内·合规内容型</span>
+          </div>
+          <h3 class="card-title">互金协会通报11款App收银页违规：帮中小电商小程序做信贷展示文案自查与整改清单</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>12月30日中国互联网金融协会发布《金融产品网络营销违规活动自律通报（第3期）》，点名网易严选、华住会、转转等11款App及小程序在订单页、收银页未区隔支付工具与信贷产品或未明示信贷性质，要求自通报之日起15个工作日内整改；依据2026年9月30日施行的《金融产品网络营销管理办法》持续监测。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(2)">查看分析</button>
+          </div>
+        </article>
+        <article class="card opp" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="badge">商机 03</span>
+            <span class="chip">外贸·费率窗口期</span>
+          </div>
+          <h3 class="card-title">TikTok Shop美区降佣12月31日到期：帮高客单卖家重算1月价卡与毛利体检</h3>
+          <p class="card-sum"><b style="color:var(--c)">信号依据：</b>TikTok Shop美国站高货值商品门槛以上部分2.9%阶梯佣金，以及Seller LIVE Auction新卖家4%、现有卖家高客单3%降佣，均于太平洋时间12月31日到期且官方未公布延期，1月起按5%或6%基础费率全额计佣；以5000美元基数、6%类目、3000美元门槛估算，12月佣金238美元、1月300美元，单笔多62美元。</p>
+          <div class="card-foot">
+            <span class="time">点击查看完整分析</span>
+            <button class="opp-btn" onclick="openOpp(3)">查看分析</button>
+          </div>
+        </article></div>
+    </section>
+</main>
+
+<footer class="foot wrap">
+  本日报共 <b style="color:var(--mut)">6</b> 条 ｜ 数据来源：公开资讯渠道自动化聚合，每条附原文出处<br>
+  生成于 12月31日 08:00（北京时间） ｜ 收录区间 12月30日 08:00（北京时间） – 12月31日 08:00（北京时间）
+</footer>
+
+
+        <div class="modal" id="opp-modal-1">
+          <div class="modal-mask" onclick="closeOpp(1)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(1)" title="关闭">×</button>
+            <div class="modal-tag">国内·餐饮经营服务型</div>
+            <h3 class="modal-title">外卖「补贴十条」落地：帮本地餐饮小店做成本底线表与不靠补贴的到店内容包</h3>
+            <p class="modal-signal">信号依据：12月30日市场监管总局发布《外卖平台补贴行为规范十条》，明确平台不得强制商家参加补贴、不得倒逼商家低于成本价售商品、补贴须至少提前7日公开金额与规则；12月29日京沪市场监管部门联合约谈美团外卖、淘宝闪购、京东外卖，三平台承诺《外卖平台保障平台内经营者自主经营权益12项措施》。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>依赖平台满减红包拉单、却被摊薄毛利的本地餐饮小店与小型连锁老板；通过同城餐饮商家群、食材供应商转介绍和到店拜访触达。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>平台被禁止用流量和算法逼商家跟补，过去那套「先降价换单量」的账要重算；交付「一页成本底线与菜品毛利表＋不靠补贴的菜单套餐文案＋到店与私域7天口播稿」，按店收一次性整理费或月度内容更新费。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>活是算菜品成本、改菜单文案、写朋友圈与短视频口播，AI 辅助出初稿和表格，1–2 人内容小团队可同时服务多家门店；买家是餐饮老板和小团队负责人，不需要技术或资质门槛。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低（估算：0–500 元，主要是表格模板、到店实拍交通与剪辑工具；不进货、不替商家垫补贴）。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>新规约束的是平台行为，不等于商家流量会自动回升，别承诺「补贴退潮后单量翻倍」；商家参加补贴仍属自愿，各平台12项措施落地节奏要看后续公开整改，先做小样本试点再批量收钱。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>找一家常被平台活动摊薄毛利的餐饮店，免费算一页「菜品成本底线＋不跟补的套餐文案」，再报到店内容包月度价。</p></div>
+            </div>
+            <a class="opp-link" href="https://news.southcn.com/node_b36d35b4e2/361dd0fbbe.shtml" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+        <div class="modal" id="opp-modal-2">
+          <div class="modal-mask" onclick="closeOpp(2)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(2)" title="关闭">×</button>
+            <div class="modal-tag">国内·合规内容型</div>
+            <h3 class="modal-title">互金协会通报11款App收银页违规：帮中小电商小程序做信贷展示文案自查与整改清单</h3>
+            <p class="modal-signal">信号依据：12月30日中国互联网金融协会发布《金融产品网络营销违规活动自律通报（第3期）》，点名网易严选、华住会、转转等11款App及小程序在订单页、收银页未区隔支付工具与信贷产品或未明示信贷性质，要求自通报之日起15个工作日内整改；依据2026年9月30日施行的《金融产品网络营销管理办法》持续监测。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>在小程序、H5或自建商城里接入了分期、白条、先用后付的中小电商与本地生活平台运营负责人；通过电商服务商社群、支付服务商转介绍和行业合规交流群触达。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>被点名的大平台要整改，同类中小站点随时可能被下一期监测覆盖；交付「订单页与收银页文案自查表＋信贷产品明示话术模板＋15工作日整改节点清单」，按站点收一次性审校费，页面改动由商家技术人员执行。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>活是逐页核文案、补产品性质与服务主体说明、列整改清单，AI 辅助批量起草改法，内容型选手或2–3人运营小团队即可承接；不碰支付接口开发和金融牌照，买家是运营负责人而非程序员。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低（估算：0–300 元，主要是截图核页工时与清单模板；页面开发改造由商家自行承担）。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>这次通报只是自律管理，逾期未改会移送管理部门，别把「保证不被通报」当卖点；对未开通信贷的用户不得展示或诱导开通，涉及支付与信贷主体信息必须如实核对，绝不代写虚假主体或代办金融资质。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>挑一个接入分期的中小商城，按订单页与收银页截屏填一份「信贷展示自查＋改写话术表」，再报审校价。</p></div>
+            </div>
+            <a class="opp-link" href="https://www.huxiu.com/moment/1309029.html" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+        <div class="modal" id="opp-modal-3">
+          <div class="modal-mask" onclick="closeOpp(3)"></div>
+          <div class="modal-box">
+            <button class="modal-close" onclick="closeOpp(3)" title="关闭">×</button>
+            <div class="modal-tag">外贸·费率窗口期</div>
+            <h3 class="modal-title">TikTok Shop美区降佣12月31日到期：帮高客单卖家重算1月价卡与毛利体检</h3>
+            <p class="modal-signal">信号依据：TikTok Shop美国站高货值商品门槛以上部分2.9%阶梯佣金，以及Seller LIVE Auction新卖家4%、现有卖家高客单3%降佣，均于太平洋时间12月31日到期且官方未公布延期，1月起按5%或6%基础费率全额计佣；以5000美元基数、6%类目、3000美元门槛估算，12月佣金238美元、1月300美元，单笔多62美元。</p>
+            <div class="modal-body">
+              <div class="mrow"><span class="mk">客户在哪里</span><p>做美国站高客单商品与直播竞拍的跨境卖家及代运营小团队；通过TikTok美区卖家群、跨境服务商社群和物流货代转介绍触达。</p></div>
+              <div class="mrow"><span class="mk">价值是什么</span><p>费率切回全额会直接吃掉高客单商品的净利，很多卖家还在拿12月价卡报1月单；交付「命中类目与门槛的SKU清单＋1月佣金与毛利重算表＋调价与USPS面单切换清单」，按店铺或按SKU数量收一次性服务费。</p></div>
+              <div class="mrow"><span class="mk">为什么适合小团队</span><p>活是导SKU表、按门槛和类目算费率、列调价建议，AI 辅助批量核算与出表，运营型小团队即可承接；没做过美区高客单的读者先当案例看，你的机会在前两条国内条目。</p></div>
+              <div class="mrow"><span class="mk">启动成本</span><p>低（估算：0–300 元，主要是表格模板与核算工时；不囤货、不垫广告费）。</p></div>
+              <div class="mrow warn"><span class="mk warn">避坑提示</span><p>阶梯优惠只覆盖16个指定类目、且按子订单门槛1500/3000/4500美元分档，别把全店SKU一刀切按2.9%算；官方未公布2027年替代优惠，调价要留足毛利缓冲，同时核对12月31日前自发货USPS面单切至TikTok Shipping的节点，漏切换会影响履约。</p></div>
+              <div class="mrow"><span class="mk">第一周启动</span><p>导出一家美区店铺的高货值与竞拍SKU，按全额费率重算一页「1月佣金与毛利对照表」并试报价。</p></div>
+            </div>
+            <a class="opp-link" href="https://china.qianlong.com/2026/1230/8769444.shtml" target="_blank" rel="noopener noreferrer">相关来源 ↗</a>
+          </div>
+        </div>
+
+<button class="to-top" id="toTop" title="回到顶部">↑</button>
+<script>
+(function(){
+  var btn=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    btn.classList.toggle('show', window.scrollY>520);
+  });
+  btn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.openOpp=function(i){document.getElementById('opp-modal-'+i).classList.add('show')};
+  window.closeOpp=function(i){document.getElementById('opp-modal-'+i).classList.remove('show')};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){document.querySelectorAll('.modal.show').forEach(function(m){m.classList.remove('show')})}
+  });
+})();
+</script>
+</body>
+</html>
